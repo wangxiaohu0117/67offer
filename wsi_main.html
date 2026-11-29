@@ -1,0 +1,2324 @@
+
+
+<script type="text/javascript" src="/site/common/jquery-ui.js"></script>
+<script type="text/javascript">
+     $(function() {
+        $("#layerPopup0").draggable({ handle: 'p' });
+        $("#layerPopup1").draggable({ handle: 'p' });
+		$("#layerPopup2").draggable({ handle: 'p' });
+		$("#layerPopup3").draggable({ handle: 'p' });
+		$("#layerPopup4").draggable({ handle: 'p' });
+		$("#layerPopup5").draggable({ handle: 'p' });
+        $("div, p").disableSelection();
+    });
+
+ function layerClose(id) {
+  document.getElementById("layerPopup" + id).style.visibility = "hidden";
+ }
+
+ function closeByToday(id){
+  if (document.getElementById("chkbox" + id).checked) {
+   setCookie("layerPopup" + id, "done", 1);
+  }
+
+  document.getElementById("layerPopup" + id).style.visibility = "hidden";
+  document.getElementById("chkbox" + id).checked = false;
+ }
+
+ function setCookie(name, value, expiredays) {
+  var todayDate = new Date();
+
+  todayDate.setDate(todayDate.getDate() + expiredays);
+
+  document.cookie = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";";
+ }
+</script>
+<!--새창크기정의-->
+<script language="javascript">
+<!--
+function openit130911() {
+newWindow = window.open('/site/main/popup/130911/130911_bus.html', '셔틀버스운행안내', 'width=600,height=640');
+}
+// -->
+</script>
+<!--새창크기정의-->
+<style>
+.layerPopup_footer {position:relative; padding:5px; background-color:#000;line-height:20px; font-size:12px; color:#CCC}
+.layerPopup_footer a {position:absolute; right:5px; font-weight:bold; color:#FFF}
+.layerPopup_footer a:hover, .layerPopup_footer a:focus {color:#fff}
+img { display:block}
+</style>
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Noto+Sans:400,400i,700,700i&display=swap" rel="stylesheet">
+<style>
+#layerPopup3 a:hover {text-decoration:none}
+</style>
+
+<!--
+<div id="layerPopup6" style="border:1px solid rgb(0, 0, 0); left:10px; top:10px; visibility:visible; position:fixed; z-index:9999999" class="ui-draggable mobileSize">	
+	<div style="position:relative">				
+		<a href="https://ent.wsu.ac.kr/page/index.jsp?code=ejoin0501a" target="_blank"><img src="/site/main/popup/popup20240430_2_wsi.jpg" alt="프랑스 INBP 명장 초청 고교생 대상 비엔누아즈리 특강" style="vertical-align:top" border="0"></a>
+	</div>
+	<div class="layerPopup_footer"><input name="chkbox6" id="chkbox6" onClick="closeByToday(6)" type="checkbox" title="하루 동안 이 창을 열지 않음 체크박스"> 하루 동안 이 창을 열지 않습니다.<a onClick="layerClose(6);" href="#self">창닫기</a></div>
+</div>
+-->
+
+
+
+<script type="text/javascript">
+var cookiedata = document.cookie;
+
+for (i = 0; i < 10; i++){
+	var el = document.getElementById("layerPopup" + i);
+	if(el) {
+		if (cookiedata.indexOf("layerPopup" + i + "=done") > -1) {
+			el.style.display = "none";
+		} else el.style.display =" block";
+	}
+}
+</script>
+<!doctype html>
+<html lang="ko">
+<head>
+	<title> : 우송정보대학</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="Keywords" content="우송정보대학, 우송정보대, 정보대, 정보대학">
+	<meta name="title" content="한국대표 명장으로 키우겠습니다, 우송정보대학">
+	<meta name="description" content="한국대표 명장으로 키우겠습니다, 우송정보대학">
+	<meta name="format-detection" content="telephone=no" />
+	<link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:100,300,400,500,700,900&display=swap&subset=korean" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+	<link href="/site/common/fontawesome-pro-6.1.1-web/css/all.min.css" rel="stylesheet">
+	<link href="/site/common/bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+	<link href="/site/common/bxslider/4.2.12/jquery.bxslider.css" rel="stylesheet">
+	<link rel="stylesheet" href="/site/common/animated.css">
+	<link rel="stylesheet" href="/site/main/css/common2026_1.css?ver1">	
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">	
+	<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+	<script src="/site/common/plugin.js"></script>
+	<script src="../js/common.jsp"></script>
+	<script src="../js/validate.jsp"></script>
+	<script src="../js/func.jsp"></script>
+	<script src="../../js/arrow_slider.js" defer></script>
+	<script src="/site/common/common.js"></script><!-- 구글 웹 분석 서비스 -->
+	<script>
+		var code="";
+	</script>
+</head>
+<body>
+
+	<!-- skipToContent -->
+	<div id="skipToContent"> 
+		<a href="#bodyCon">본문 바로가기</a>
+	</div>
+	<!-- //skipToContent -->
+
+	<!-- wrap -->
+	<div id="wrap">
+		<!-- headerWrap -->
+		<div class="headerWrap">
+			<article id="headerTop">
+				<section>
+					<div class="headerTopLeft_n">						
+						<a href="https://wsinfo.wsi.ac.kr" target="_blank" title="대학정보시스템이 새창으로 열립니다">대학정보시스템</a>
+						<a href="https://lms.wsi.ac.kr/" target="_blank" title="해당페이지가 새창으로 열립니다">LMS</a>
+						<a href="https://sign.wsi.ac.kr" target="_blank" title="해당페이지가 새창으로 열립니다">그룹웨어</a>
+						<a href="https://att.wsi.ac.kr/wsi/online/index.html" target="_blank" title="해당페이지가 새창으로 열립니다" style="text-align:center">전자출결 - 교수</a>
+						<a href="https://att.wsi.ac.kr/wsi/student/index.html?langval=en" target="_blank" title="해당페이지가 새창으로 열립니다" style="text-align:center">전자출결 - 학생</a>
+					</div>
+					<div class="headerTopRight">
+						<a href="https://www.wsi.ac.kr/main/index.jsp" title="해당페이지로 이동합니다" class="on">KOR</a>
+						<a href="http://english.wsi.ac.kr" target="_blank" title="해당페이지가 새창으로 열립니다">ENG</a>
+						<a href="http://chinese.wsi.ac.kr" target="_blank" title="해당페이지가 새창으로 열립니다">中文</a>						
+						
+						<a href="https://www.wsi.ac.kr/main/login.jsp" title="로그인 페이지로 이동합니다" class="user"><i class="fa-solid fa-user"></i></a>
+						
+						
+					</div>
+				</section>
+			</article>
+			<header>
+				<section>
+					<h1 class="WhiteLogo"><a href="/main/index.jsp" title="우송정보대학 메인페이지로 이동합니다"><img src="/site/main/img/WhiteLogo.png" class="img-responsive" alt="우송정보대학"></a></h1>
+					<h1 class="ColorLogo"><a href="/main/index.jsp" title="우송정보대학 메인페이지로 이동합니다"><img src="/site/main/img/ColorLogo.png" class="img-responsive" alt="우송정보대학"></a></h1>
+					
+					<nav id="mainNav">
+						<h2 class="tit">전체 메뉴</h2>
+						<button type="button" class="navClose" title="전체 메뉴 닫기"><i class="fa-solid fa-xmark"></i></button>
+						<ul class="gnb">
+							<li>
+								<a href="/page/index.jsp?code=intro0101a" title="대학소개 페이지로 이동합니다">대학소개</a>
+								<div class="snb">
+									<div class="inner">
+										<div class="smCon">
+											<ul>
+												<li>
+													<a href="/page/index.jsp?code=intro0101a" title="총장인사말 페이지로 이동합니다">총장인사말</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0101a" title="총장인사말 페이지로 이동합니다">총장인사말</a></li>
+														<li><a href="/board/index.jsp?code=intro0101b" title="총장동정 페이지로 이동합니다">총장동정</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0201a" title="이념과비전 페이지로 이동합니다">이념과비전</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0201a" title="대학이념과 비전 페이지로 이동합니다">대학이념과 비전</a></li>
+														<li><a href="/page/index.jsp?code=intro0201b" title="교육목표와 인재상 페이지로 이동합니다">교육목표와 인재상</a></li>
+														<li><a href="/page/index.jsp?code=intro0201c" title="VISION2035 전략 체계 페이지로 이동합니다">VISION2035 전략 체계</a></li>
+														<li><a href="/page/index.jsp?code=intro0201d" title="윤리헌장과 윤리강령 페이지로 이동합니다">윤리헌장과 윤리강령</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0301e" title="우송학원70주년-연혁 페이지로 이동합니다">우송학원70주년-연혁</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0301e" title="2021년~현재 페이지로 이동합니다">2021년~현재</a></li>
+														<li><a href="/page/index.jsp?code=intro0301a" title="2020년~2011년 페이지로 이동합니다">2020년~2011년</a></li>
+														<li><a href="/page/index.jsp?code=intro0301b" title="2010년~2001년 페이지로 이동합니다">2010년~2001년</a></li>
+														<li><a href="/page/index.jsp?code=intro0301c" title="2000년~1991년 페이지로 이동합니다">2000년~1991년</a></li>
+														<li><a href="/page/index.jsp?code=intro0301d" title="1990년~1950년 페이지로 이동합니다">1990년~1950년</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0401a" title="우송정보대UI 페이지로 이동합니다">우송정보대UI</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0401a" title="심볼/로고소개 페이지로 이동합니다">심볼/로고소개</a></li>
+														<li><a href="/page/index.jsp?code=intro0401b" title="교가 페이지로 이동합니다">교가</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0501" title="대학정보 페이지로 이동합니다">대학정보</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0501" title="대학조직도 페이지로 이동합니다">대학조직도</a></li>
+														<li><a href="/page/index.jsp?code=intro0502a" title="대학현황 페이지로 이동합니다">대학현황</a></li>
+														<li><a href="/page/index.jsp?code=intro0503_2026" title="대학요람 페이지로 이동합니다">대학요람</a></li>
+														<li><a href="/page/index.jsp?code=intro0504a" title="대학규정집 페이지로 이동합니다">대학규정집</a></li>
+														<li><a href="/page/index.jsp?code=intro0505a" title="정보공개 페이지로 이동합니다">정보공개</a></li>
+														<li style="display:none"><a href="/page/index.jsp?code=intro0506a" title="특성화사업 추진단 페이지로 이동합니다">특성화사업추진단</a></li>
+														<li style="display:none"><a href="/page/index.jsp?code=intro0507" title="교육역량강화사업 페이지로 이동합니다">교육역량강화사업</a></li>
+														<li><a href="/board/index.jsp?code=intro0508a" title="청탁금지법 알아보기 페이지로 이동합니다">청탁금지법 알아보기</a></li>
+														<li><a href="/board/index.jsp?code=intro0509" title="등록금심의위원회 페이지로 이동합니다">등록금심의위원회</a></li>
+														<li><a href="/board/index.jsp?code=intro0510" title="대학평의원회 페이지로 이동합니다">대학평의원회</a></li>
+														<li><a href="/board/index.jsp?code=intro0511" title="기금운용심의회 페이지로 이동합니다">기금운용심의회</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0601" title="법인소개 페이지로 이동합니다">법인소개</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0601" title="이사장인사말 페이지로 이동합니다">이사장인사말</a></li>
+														<li><a href="/page/index.jsp?code=intro0602" title="창학이념 페이지로 이동합니다">창학이념</a></li>
+														<li><a href="/page/index.jsp?code=intro0603" title="연혁 페이지로 이동합니다">연혁</a></li>
+														<li><a href="/page/index.jsp?code=intro0604" title="임원현황 페이지로 이동합니다">임원현황</a></li>
+														<li><a href="/board/index.jsp?code=intro0605" title="이사회회의록 페이지로 이동합니다">이사회회의록</a></li>
+													</ul>
+												</li>
+												<li style="display:none">
+													<a href="/page/index.jsp?code=intro0701" title="우송학원70주년 페이지로 이동합니다">우송학원70주년</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0701" title="우송학원70주년 페이지로 이동합니다">우송학원70주년</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0801c" title="홍보갤러리 페이지로 이동합니다">홍보갤러리</a>
+													<ul>														
+														<li><a href="/page/index.jsp?code=intro0801c" title="e-Brochure 페이지로 이동합니다">e-Brochure</a></li>
+														<li><a href="/page/index.jsp?code=intro0801a" title="Webzine 페이지로 이동합니다">Webzine</a></li>
+														<li><a href="/board/index.jsp?code=intro0801g" title="사진갤러리 페이지로 이동합니다">사진갤러리</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro0901a" title="캠퍼스지도 페이지로 이동합니다">캠퍼스안내</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro0901a" title="캠퍼스지도 페이지로 이동합니다">캠퍼스지도</a></li>
+														<li><a href="http://vr.wsi.ac.kr/" target="_blank" title="캠퍼스 사이버투어 페이지가 새창으로 열립니다">캠퍼스 사이버투어 <span class="blank"></span></a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro1001a" title="전화번호검색 페이지로 이동합니다">전화번호검색</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro1001a" title="전화번호검색 페이지로 이동합니다">전화번호검색</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=intro1101" title="찾아오시는길 페이지로 이동합니다">찾아오시는길</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=intro1101" title="찾아오시는길 페이지로 이동합니다">찾아오시는길</a></li>
+													</ul>
+												</li>
+												
+											</ul>
+											
+										</div>										
+									</div>
+								</div>
+							</li>
+							<li class="entLink">
+								<a href="https://ent.wsi.ac.kr" target="_blank" title="입학안내 페이지가 새창으로 열립니다">입학안내 <i class="fa-regular fa-arrow-up-right-from-square"></i></a>
+							</li>
+							<li>
+								<a href="/page/index.jsp?code=major0101a" title="학과소개 페이지로 이동합니다">학과소개</a>
+								<div class="snb">
+									<div class="inner">
+										<div class="smCon">
+											<ul>
+												<li>
+													<a href="/page/index.jsp?code=major0101a" title="K-푸드스쿨 페이지로 이동합니다">K-푸드스쿨</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0101a" title="K-베이커리학부 페이지로 이동합니다">K-베이커리학부</a></li>														
+														<li><a href="/page/index.jsp?code=major0101c" title="K-푸드조리과 페이지로 이동합니다">K-푸드조리과</a></li>														
+														<li><a href="/page/index.jsp?code=major0101g" title="외식조리학부 페이지로 이동합니다">외식조리학부</a></li>
+														<li><a href="/page/index.jsp?code=major0101h" title="일본외식조리학부 페이지로 이동합니다">일본외식조리학부</a></li>
+														<li><a href="/page/index.jsp?code=major0101i" title="제과제빵과 페이지로 이동합니다">제과제빵과</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=major0101b" title="K-아트스쿨 페이지로 이동합니다">K-아트스쿨</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0101b" title="K-뷰티학부 페이지로 이동합니다">K-뷰티학부</a></li>
+														<li><a href="/page/index.jsp?code=major0401b" title="글로벌실용예술학부 페이지로 이동합니다">글로벌실용예술학부</a></li>
+														<li><a href="/page/index.jsp?code=major0101f" title="뷰티디자인학부 페이지로 이동합니다">뷰티디자인학부</a></li>
+														<li><a href="/page/index.jsp?code=major0401a" title="e-스포츠과 페이지로 이동합니다">e-스포츠과</a></li>														
+														<li><a href="/page/index.jsp?code=major0401c" title="만화웹툰과 페이지로 이동합니다">만화웹툰과</a></li>
+														<li><a href="/page/index.jsp?code=major0401d" title="관광(크리에이터)과 페이지로 이동합니다">관광(크리에이터)과</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=major0201a" title="미래기술스쿨 페이지로 이동합니다">미래기술스쿨</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0201a" title="리모델링건축과 페이지로 이동합니다">리모델링건축과</a></li>
+														<li><a href="/page/index.jsp?code=major0201b" title="스마트자동차기계학부 페이지로 이동합니다">스마트자동차기계학부</a></li>
+														<li><a href="/page/index.jsp?code=major0201c" title="재난소방안전관리과 페이지로 이동합니다">재난소방안전관리과</a></li>
+														<li><a href="/page/index.jsp?code=major0201d" title="철도차량운전과 페이지로 이동합니다">철도차량운전과</a></li>
+														<li><a href="/page/index.jsp?code=major0501d" title="철도전기과 페이지로 이동합니다">철도전기과</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=major0301a" title="보건복지스쿨 페이지로 이동합니다">보건복지스쿨</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0301a" title="간호학과 페이지로 이동합니다">간호학과</a></li>  
+														<li><a href="/page/index.jsp?code=major0301b" title="보건의료행정과 페이지로 이동합니다">보건의료행정과</a></li>  
+														<li><a href="/page/index.jsp?code=major0301c" title="사회복지과 페이지로 이동합니다">사회복지과</a></li>  
+														<li><a href="/page/index.jsp?code=major0301d" title="유아교육과 페이지로 이동합니다">유아교육과</a></li>
+														<li><a href="/page/index.jsp?code=major0101d" title="동물보건과 페이지로 이동합니다">동물보건과</a></li>
+														<li><a href="/page/index.jsp?code=major0101e" title="반려동물학부 페이지로 이동합니다">반려동물학부</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=major0501a" title="미래성인스쿨 페이지로 이동합니다">미래성인스쿨</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0501a" title="스마트팩토리과 페이지로 이동합니다">스마트팩토리과</a></li>														
+														<li><a href="/page/index.jsp?code=major0501c" title="조리·제과제빵과 페이지로 이동합니다">조리·제과제빵과</a></li>														
+														<li><a href="/page/index.jsp?code=major0501e" title="산업안전과(야간) 페이지로 이동합니다">산업안전과(야간)</a></li>
+														<li><a href="/page/index.jsp?code=major0501f" title="철도토목안전과(야간) 페이지로 이동합니다">철도토목안전과(야간)</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=major0501b" title="자율전공학부 페이지로 이동합니다">자율전공학부</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=major0501b" title="스포츠운동재활과, 대학연계자율전공 페이지로 이동합니다">스포츠운동재활과, 대학연계자율전공</a></li>		
+														<li><a href="/page/index.jsp?code=major0501g" title="파크골프산업과 페이지로 이동합니다">파크골프산업과</a></li>	
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="/page/index.jsp?code=organization0101h" title="대학기관 페이지로 이동합니다">대학기관</a>
+								<div class="snb">
+									<div class="inner">
+										<div class="smCon">
+											<ul>
+												<li>
+													<a href="/page/index.jsp?code=organization0101h" title="행정부서 페이지로 이동합니다">행정부서</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=organization0101h" title="교육혁신본부 기획실/성과관리혁신실 페이지로 이동합니다">교육혁신본부 기획실/성과관리혁신실</a></li>
+														<li><a href="/page/index.jsp?code=organization0101c" title="교육혁신본부 학생복지·장학팀 페이지로 이동합니다">교육혁신본부 학생복지·장학팀</a></li>
+														<li><a href="/page/index.jsp?code=organization0101e" title="교육혁신본부 취업팀 페이지로 이동합니다">교육혁신본부 취업팀</a></li>
+														<li><a href="/page/index.jsp?code=organization0101a" title="교무처 페이지로 이동합니다">교무처</a></li>
+														<li><a href="/page/index.jsp?code=organization0101b" title="입학처 페이지로 이동합니다">입학처</a></li>
+														<li><a href="/page/index.jsp?code=organization0101f" title="총무처 페이지로 이동합니다">총무처</a></li>
+														<li><a href="/page/index.jsp?code=organization0101d" title="산학협력단 페이지로 이동합니다">산학협력단</a></li>
+														<li><a href="/page/index.jsp?code=organization0101m" title="앵커사업단 페이지로 이동합니다">앵커사업단</a></li>
+														<li><a href="/page/index.jsp?code=organization0101l" title="혁신지원사업단 페이지로 이동합니다">혁신지원사업단</a></li>
+														<li><a href="/page/index.jsp?code=organization0101n" title="성인학습지원단 페이지로 이동합니다">성인학습지원단</a></li>
+														<li><a href="/page/index.jsp?code=organization0101j" title="예비군연대본부 페이지로 이동합니다">예비군연대본부</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=organization0201a" title="부속기관 페이지로 이동합니다">부속기관</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=organization0201a" title="우송도서관 페이지로 이동합니다">우송도서관</a></li>
+														<li><a href="/page/index.jsp?code=organization0201b" title="학생생활관(기숙사) 페이지로 이동합니다">학생생활관(기숙사)</a></li>
+														<li><a href="/page/index.jsp?code=organization0201c" title="취업지원센터 페이지로 이동합니다">취업지원센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201d" title="교수학습지원센터 페이지로 이동합니다">교수학습지원센터</a></li>
+														<!--<li><a href="/page/index.jsp?code=organization0201e" title="인성개발원 페이지로 이동합니다">인성개발원</a></li>-->
+														<li><a href="/page/index.jsp?code=organization0201p" title="교양교육센터 페이지로 이동합니다">교양교육센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201g" title="학생상담센터 페이지로 이동합니다">학생상담센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201h" title="우송예술회관 페이지로 이동합니다">우송예술회관</a></li>
+														<!--<li><a href="/page/index.jsp?code=organization0201i" title="어학교육센터 페이지로 이동합니다">어학교육센터</a></li>-->
+														<li><a href="/page/index.jsp?code=organization0201ja" title="장애학생지원센터 페이지로 이동합니다">장애학생지원센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201k" title="우송수련원 페이지로 이동합니다">우송수련원</a></li>
+														<li><a href="/page/index.jsp?code=organization0201l" title="우송정보센터 페이지로 이동합니다">우송정보센터</a></li>
+														<!--<li><a href="/page/index.jsp?code=organization0201m" title="비즈니스교육센터 페이지로 이동합니다">비즈니스교육센터</a></li>-->
+														<li><a href="/page/index.jsp?code=organization0201q" title="보건실 페이지로 이동합니다">보건실</a></li>
+														<!--<li><a href="/page/index.jsp?code=organization0201r" title="NCS교육지원센터 페이지로 이동합니다">NCS교육지원센터</a></li>-->
+														<li><a href="/page/index.jsp?code=organization0201s" title="Global협력센터 페이지로 이동합니다">Global협력센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201t" title="창업교육센터 페이지로 이동합니다">창업교육센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201u" title="현장실습지원센터 페이지로 이동합니다">현장실습지원센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201w" title="한국어교육센터 페이지로 이동합니다">한국어교육센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0201x" title="우송스포츠센터 페이지로 이동합니다">우송스포츠센터</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=organization0301a" title="부속교육기관 페이지로 이동합니다">부속교육기관</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=organization0301a" title="우송어학센터 페이지로 이동합니다">우송어학센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0301b" title="우송IT교육센터 페이지로 이동합니다">우송IT교육센터</a></li>
+														<li><a href="/page/index.jsp?code=organization0301c" title="평생교육원 페이지로 이동합니다">평생교육원</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=organization0401a" title="자치기구 페이지로 이동합니다">자치기구</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=organization0401a" title="총학생회 페이지로 이동합니다">총학생회</a></li>
+														<li><a href="/page/index.jsp?code=organization0401b" title="교내신문사 페이지로 이동합니다">교내신문사</a></li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="/page/index.jsp?code=life0101a_2026" title="대학생활 페이지로 이동합니다">대학생활</a>
+								<div class="snb">
+									<div class="inner">
+										<div class="smCon">
+											<ul>
+												<li>
+													<a href="/page/index.jsp?code=life0101a_2026" title="학사안내 페이지로 이동합니다">학사안내</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0101a_2026" title="학사일정 페이지로 이동합니다">학사일정</a></li>
+														<li><a href="/page/index.jsp?code=life0102b" title="장학제도 페이지로 이동합니다">장학제도</a></li>
+														<li><a href="/page/index.jsp?code=life0103a" title="등록/수강/기타 페이지로 이동합니다">등록/수강/기타</a></li>
+														<li><a href="/page/index.jsp?code=life0104" title="수료/졸업 페이지로 이동합니다">수료/졸업</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=life0201a" title="학생서비스 페이지로 이동합니다">학생서비스</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0201a" title="증명서 발급 및 기재사항 정정 페이지로 이동합니다">증명서 발급 및 기재사항 정정</a></li>
+														<li><a href="/page/index.jsp?code=life0202b" title="학생증발급 페이지로 이동합니다">학생증발급</a></li>
+														<!--<li><a href="/page/index.jsp?code=life0203a" title="학생생활규정 페이지로 이동합니다">학생생활규정</a></li>-->
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=life0401aa" title="진로나침반 페이지로 이동합니다">진로나침반</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0401aa" title="유학정보센터 페이지로 이동합니다">유학정보센터</a></li>
+														<li><a href="http://www.gosi.go.kr" target="_blank" title="국가고시안내 사이트가 새창으로 열립니다">국가고시안내 <span class="blank"></span></a></li>
+														<li><a href="http://www.q-net.or.kr/main.jsp" target="_blank" title="국가자격안내 사이트가 새창으로 열립니다">국가자격안내<span class="blank"></span></a></li>
+														<li><a href="http://career.wsi.ac.kr/wsi/user/main/" target="_blank" title="취업넷 사이트가 새창으로 열립니다">취업넷<span class="blank"></span></a></li>
+													</ul>
+												</li>
+												<!--
+												<li>
+													<a href="/page/index.jsp?code=life0501a" title="스쿨버스안내 페이지로 이동합니다">스쿨버스안내</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0501a" title="통학버스등교 페이지로 이동합니다">통학버스등교</a></li>
+														<li><a href="/page/index.jsp?code=life0501b" title="통학버스하교 페이지로 이동합니다">통학버스하교</a></li>
+														<li><a href="/page/index.jsp?code=life0501d" title="비래동기숙사순환버스 페이지로 이동합니다">비래동기숙사순환버스</a></li>
+														<li><a href="/page/index.jsp?code=life0501e" title="통학버스 모바일 매뉴얼 페이지로 이동합니다">통학버스 모바일 매뉴얼</a></li>-->
+														<!--<li><a href="/page/index.jsp?code=life0505" title="(청주노선) 승차권 구입안내 페이지로 이동합니다">(청주노선) 승차권 구입안내</a></li>-->
+												<!--</ul>
+												</li>
+												-->
+												<li>
+													<a href="/board/index.jsp?code=life0601a" title="기숙사안내 페이지로 이동합니다">기숙사안내</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=life0601a" title="기숙사/생활관안내 페이지로 이동합니다">기숙사/생활관안내</a></li>
+														<li><a href="/page/index.jsp?code=life0601b" title="위치 및 연락처 페이지로 이동합니다">위치 및 연락처</a></li>
+														<li><a href="/page/index.jsp?code=life0601c" title="기숙사규정안내 페이지로 이동합니다">기숙사규정안내</a></li>
+														<li><a href="/page/index.jsp?code=life0601d" title="생활관규정안내 페이지로 이동합니다">생활관규정안내</a></li>
+														<li><a href="/page/index.jsp?code=life0601e" title="자주하는질문 페이지로 이동합니다">자주하는질문</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=life0701a" title="복지시설안내 페이지로 이동합니다">복지시설안내</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0701a" title="편의시설 페이지로 이동합니다">편의시설</a></li>
+														<li><a href="/page/index.jsp?code=life0701b" title="구내식당 페이지로 이동합니다">구내식당</a></li>
+														<li><a href="/page/index.jsp?code=life0701c" title="카페(매점) 페이지로 이동합니다">카페(매점)</a></li>
+														<li><a href="/page/index.jsp?code=life0701d" title="솔파인레스토랑 페이지로 이동합니다">솔파인레스토랑</a></li>
+														<li style="display:none"><a href="/page/index.jsp?code=life0701e" title="솔파인베이커리 페이지로 이동합니다">솔파인베이커리</a></li>
+														<li><a href="/page/index.jsp?code=life0701f" title="솔코리안레스토랑 페이지로 이동합니다">솔코리안레스토랑</a></li>
+														<li><a href="/page/index.jsp?code=life0701g" title="솔도르리카페 페이지로 이동합니다">솔도르리카페</a></li>
+														<!--<li><a href="/page/index.jsp?code=life0701h" title="솔도르리비스트로 페이지로 이동합니다">솔도르리비스트로</a></li>-->
+														<li><a href="/page/index.jsp?code=life0701i" title="F스포렉스 페이지로 이동합니다">F스포렉스</a></li>
+														<li><a href="/page/index.jsp?code=life0701j" title="우송스포츠센터 페이지로 이동합니다">우송스포츠센터</a></li>
+														<li><a href="/page/index.jsp?code=life0701k" title="우송예술회관 페이지로 이동합니다">우송예술회관</a></li>
+														<li><a href="/page/index.jsp?code=life0701l" title="대전화병원 페이지로 이동합니다">대전화병원</a></li>
+														<li><a href="/page/index.jsp?code=life0701m" title="우송수련원 페이지로 이동합니다">우송수련원</a></li>
+														<!--<li><a href="/page/index.jsp?code=life0701n" title="투썸플레이스 페이지로 이동합니다">투썸플레이스</a></li>-->
+														<!--<li><a href="/page/index.jsp?code=life0701o" title="비비고 페이지로 이동합니다">비비고</a></li>-->
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=life0801" title="식단안내 페이지로 이동합니다">식단안내</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0801" title="식단안내 페이지로 이동합니다">식단안내</a></li>
+													</ul>
+												</li>
+												<li style="display:none">
+													<a href="/page/index.jsp?code=life0901a" title="코로나19 대응지침 페이지로 이동합니다">코로나19 대응지침</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=life0901a" title="대면수업 관련 코로나19 대응 매뉴얼 페이지로 이동합니다">대면수업 관련 코로나19 대응 매뉴얼</a></li>
+														<li><a href="/page/index.jsp?code=life0902" title="코로나19 감염예방 행동수칙 페이지로 이동합니다">코로나19 감염예방 행동수칙</a></li>
+														<li><a href="/page/index.jsp?code=life0903" title="코로나19 발생동향 페이지로 이동합니다">코로나19 발생동향</a></li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="/board/index.jsp?code=square0101" title="대학광장 페이지로 이동합니다">대학광장</a>
+								<div class="snb">
+									<div class="inner">
+										<div class="smCon">
+											<ul>
+												<li>
+													<a href="/board/index.jsp?code=square0101" title="공지사항 페이지로 이동합니다">공지사항</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square0101" title="공지사항 페이지로 이동합니다">공지사항</a></li>
+													</ul>
+												</li>
+												<!--<li>
+													<a href="/board/index.jsp?code=square0601" title="코로나19 공지사항 페이지로 이동합니다">코로나19 공지사항</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square0601" title="코로나19 공지사항 페이지로 이동합니다">코로나19 공지사항</a></li>
+													</ul>
+												</li>-->
+												<li>
+													<a href="https://www.wsi.ac.kr/page/index.jsp?code=support0100" target="_blank" title="혁신지원사업단 페이지가 새창으로 열립니다">혁신지원사업단 <span class="blank"></span></a>
+													<ul>
+														<li><a href="https://www.wsi.ac.kr/page/index.jsp?code=support0100" target="_blank" title="혁신지원사업단 페이지가 새창으로 열립니다">혁신지원사업단 <span class="blank"></span></a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/board/index.jsp?code=square1101" title="앵커사업단 공지사항 페이지로 이동합니다">앵커사업단 공지사항</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square1101" title="앵커사업단 공지사항 페이지로 이동합니다">앵커사업단 공지사항</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/board/index.jsp?code=square0201" title="새소식 페이지로 이동합니다">새소식</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square0201" title="새소식 페이지로 이동합니다">새소식</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/board/index.jsp?code=square0301" title="보도자료 페이지로 이동합니다">보도자료</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square0301" title="보도자료 페이지로 이동합니다">보도자료</a></li>
+													</ul>
+												</li>											
+												<li>
+													<a href="/board/index.jsp?code=square0401" title="학과별 명장 Story 페이지로 이동합니다">학과별 명장 Story</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=square0401" title="학과별 명장 Story 페이지로 이동합니다">학과별 명장 Story</a></li>
+													</ul>
+												</li>											
+												<li>
+													<a href="/board/index.jsp?code=life0901" title="상담 및 건의함 페이지로 이동합니다">상담 및 건의함</a>
+													<ul>
+														<li><a href="/board/index.jsp?code=life0901" title="학생생활상담 페이지로 이동합니다">학생생활상담</a></li>
+														<li><a href="/board/index.jsp?code=square0501a" title="건의함 페이지로 이동합니다">건의함</a></li>
+														<li><a href="/page/index.jsp?code=square0501b" title="성희롱 사이버 신고센터 페이지로 이동합니다">성희롱 사이버 신고센터</a></li>
+														<li><a href="/page/online_list.jsp" title="온라인 심리상담로 이동합니다">온라인 심리상담</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=square0601a" title="입찰정보 페이지로 이동합니다">입찰정보</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=square0601a" title="입찰정보 페이지로 이동합니다">입찰정보</a></li>
+													</ul>
+												</li>
+												<!--
+												<li>
+													<a href="/page/index.jsp?code=square0701a" title="동캠퍼스 체육관 대여 신청 페이지로 이동합니다">동캠퍼스 체육관 대여 신청</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=square0701a" title="동캠퍼스 체육관 대여 신청 페이지로 이동합니다">동캠퍼스 체육관 대여 신청</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="/page/index.jsp?code=square0801a" title="동캠퍼스 운동장 대여 신청 페이지로 이동합니다">동캠퍼스 운동장 대여 신청</a>
+													<ul>
+														<li><a href="/page/index.jsp?code=square0801a" title="동캠퍼스 운동장 대여 신청 페이지로 이동합니다">동캠퍼스 운동장 대여 신청</a></li>
+													</ul>
+												</li>
+												-->
+												<li>
+													<a href="javascript:alert('시설보수중이므로 대여가 불가합니다.')" title="동캠퍼스 체육관 대여 신청 페이지로 이동합니다">동캠퍼스 체육관 대여 신청</a>
+													<ul>
+														<li><a href="javascript:alert('시설보수중이므로 대여가 불가합니다.')" title="동캠퍼스 체육관 대여 신청 페이지로 이동합니다">동캠퍼스 체육관 대여 신청</a></li>
+													</ul>
+												</li>
+												<li>
+													<a href="javascript:alert('시설보수중이므로 대여가 불가합니다.')" title="동캠퍼스 운동장 대여 신청 페이지로 이동합니다">동캠퍼스 운동장 대여 신청</a>
+													<ul>
+														<li><a href="javascript:alert('시설보수중이므로 대여가 불가합니다.')" title="동캠퍼스 운동장 대여 신청 페이지로 이동합니다">동캠퍼스 운동장 대여 신청</a></li>
+													</ul>
+												</li>
+												
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+						
+						</ul>
+						
+					</nav>
+					<div class="navDim"></div>
+					
+					<div class="menuIcon">
+						<a href="https://www.wsi.ac.kr/main/search.jsp" class="search" title="검색"><i class="fa-solid fa-magnifying-glass"></i></a>	
+						<a href="javascript:void(0)" class="menu" title="전체 메뉴 보기"><i class="fa-regular fa-bars-staggered"></i></a>	
+						<script>
+							(function () {
+								const mq = window.matchMedia('(max-width:1024px)');
+								const menuBtn = document.querySelector('.menuIcon .menu');
+								const nav = document.getElementById('mainNav');
+								const headerWrap = document.querySelector('.headerWrap');
+								const dim = document.querySelector('.navDim');
+								if (!menuBtn || !nav) return;
+
+								const icon = menuBtn.querySelector('i');
+								menuBtn.setAttribute('aria-controls', 'mainNav');
+
+								// 버튼 모양 전환: 열림 = X, 닫힘 = 햄버거
+								function setBtnState(isOpen) {
+									menuBtn.classList.toggle('is-open', isOpen);
+									menuBtn.setAttribute('aria-expanded', String(isOpen));
+									menuBtn.setAttribute('title', isOpen ? '전체 메뉴 닫기' : '전체 메뉴 보기');
+									if (icon) {
+										icon.classList.toggle('fa-bars-staggered', !isOpen);
+										icon.classList.toggle('fa-regular', !isOpen);
+										icon.classList.toggle('fa-xmark', isOpen);
+										icon.classList.toggle('fa-solid', isOpen);
+									}
+								}
+
+								function openMobile() {
+									nav.classList.add('mOpen');
+									if (dim) dim.classList.add('on');
+									document.body.classList.add('navLock');
+									setBtnState(true);
+								}
+								function closeMobile() {
+									nav.classList.remove('mOpen');
+									if (dim) dim.classList.remove('on');
+									document.body.classList.remove('navLock');
+									setBtnState(false);
+								}
+
+								menuBtn.addEventListener('click', function (e) {
+									e.preventDefault();
+									if (mq.matches) {
+										nav.classList.contains('mOpen') ? closeMobile() : openMobile();
+										return;
+									}
+									// PC: 전체메뉴 열기/닫기
+									const isOpen = nav.classList.toggle('all-open');
+									setBtnState(isOpen);
+									if (headerWrap) headerWrap.classList.add('scrollHeader');
+								});
+								
+								const closeBtn = nav.querySelector('.navClose');
+									if (closeBtn) closeBtn.addEventListener('click', function () {
+										closeMobile();
+										menuBtn.focus();
+									});
+								if (dim) dim.addEventListener('click', closeMobile);
+								document.addEventListener('keydown', function (e) {
+									if (e.key !== 'Escape') return;
+									if (nav.classList.contains('mOpen')) closeMobile();
+									else if (nav.classList.contains('all-open')) { nav.classList.remove('all-open'); setBtnState(false); }
+									menuBtn.focus();
+								});
+
+								// 모바일 아코디언
+								nav.querySelectorAll('.gnb > li, .smCon > ul > li').forEach(function (li) {
+									const link = li.querySelector(':scope > a');
+									const sub = li.querySelector(':scope > .snb, :scope > ul');
+									if (!link || !sub) return;
+									if (sub.tagName === 'UL' && sub.children.length <= 1) return;
+
+									li.classList.add('hasSub');
+									link.addEventListener('click', function (e) {
+										if (!mq.matches) return;
+										e.preventDefault();
+										const willOpen = !li.classList.contains('on');
+										Array.from(li.parentElement.children).forEach(function (s) { s.classList.remove('on'); });
+										li.classList.toggle('on', willOpen);
+										link.setAttribute('aria-expanded', String(willOpen));
+									});
+								});
+
+								// PC <-> 모바일 전환 시 초기화
+								mq.addEventListener('change', function () {
+									closeMobile();
+									nav.classList.remove('all-open');
+									nav.querySelectorAll('.on').forEach(function (el) { el.classList.remove('on'); });
+								});
+								mq.addEventListener('change', function () {
+									closeMobile();
+									nav.classList.remove('all-open');
+									nav.querySelectorAll('.on').forEach(function (el) { el.classList.remove('on'); });
+									nav.querySelectorAll('.snb').forEach(function (el) { el.removeAttribute('style'); }); // 추가
+								});
+
+								setBtnState(false);
+							})();
+						</script>
+					</div>
+					
+				</section>
+			</header>
+		</div>
+		<!-- //headerWrap -->
+		
+		<script>
+		(function () {
+			const header = document.querySelector('.headerWrap');
+			const nav = document.getElementById('mainNav');
+			if (!header) return;
+
+			const pc = window.matchMedia('(min-width: 1025px)');
+			let menuActive = false;
+
+			function updateHeader() {
+				const isActive =
+					window.scrollY > 0 ||
+					menuActive ||
+					(nav && nav.classList.contains('all-open')); // 전체메뉴 열림
+
+				header.classList.toggle('scrollHeader', isActive);
+			}
+
+			// snb가 있는 gnb 메뉴에 마우스/키보드 포커스가 들어오면 활성화
+			if (nav) {
+				nav.querySelectorAll('.gnb > li').forEach(function (li) {
+					if (!li.querySelector('.snb')) return;
+
+					function activate() {
+						if (!pc.matches) return;
+						menuActive = true;
+						updateHeader();
+					}
+					li.addEventListener('mouseenter', activate);
+					li.addEventListener('focusin', activate);
+				});
+
+				// 전체메뉴(all-open) 클래스 변화 감지
+				new MutationObserver(updateHeader)
+					.observe(nav, { attributes: true, attributeFilter: ['class'] });
+			}
+
+			// 헤더 영역을 벗어나면 해제
+			header.addEventListener('mouseleave', function () {
+				menuActive = false;
+				updateHeader();
+			});
+			header.addEventListener('focusout', function (e) {
+				if (!header.contains(e.relatedTarget)) {
+					menuActive = false;
+					updateHeader();
+				}
+			});
+
+			// PC ↔ 모바일 전환 시 초기화
+			pc.addEventListener('change', function () {
+				menuActive = false;
+				updateHeader();
+			});
+
+			window.addEventListener('scroll', updateHeader, { passive: true });
+			window.addEventListener('pageshow', updateHeader);
+			updateHeader();
+		})();
+		</script>
+	<!-- popupZone -->
+	<div id="layerPopup9">
+		<div id="popupZone">
+			<div class="popupwrap">
+				<div class="popupTop">
+					<div class="leftWrap">
+						<h4>NO.1 PROFESSIONAL COLLEGE</h4>
+						<h3><span>취업</span>으로 가는 모든 길이 <span>꽃길</span></h3>
+						<div class="popupBtn">
+							<a href="https://ent.wsi.ac.kr/main/index.jsp" title="해당페이지가 새창으로 열립니다" target="_blank">
+								<p>입학 홈페이지 <i class="fa-regular fa-arrow-up-right"></i></p>	
+								<i class="fa-regular fa-user-graduate circle"></i>
+							</a>
+							<a href="https://wsinfo.wsi.ac.kr/initcontroler" title="해당페이지가 새창으로 열립니다" target="_blank">
+								<p>대학정보시스템 <i class="fa-regular fa-arrow-up-right"></i></p>	
+								<i class="fa-regular fa-laptop-mobile circle"></i>
+							</a>
+							<a href="/board/index.jsp?code=square0301" title="해당페이지로 이동합니다" target="_self">
+								<p>HOT ISSUE <i class="fa-regular fa-arrow-right"></i></p>	
+								<i class="fa-regular fa-building-columns"></i>
+							</a>
+						</div>
+					</div>
+					<div class="rightWrap">
+						<div class="popup_social">
+							<a href="https://www.youtube.com/channel/UCCUE06lHzDNazJgnBPxB2BA" target="_blank" title="새창으로"><img src="/site/main/img/youtube_icon.svg" alt="유튜브"></a>
+							<a href="https://blog.naver.com/woosong_info" target="_blank" title="새창으로"><img src="/site/main/img/blog_icon.svg" alt="네이버블로그"></a>
+							<a href="https://www.instagram.com/woosong_college/" target="_blank" title="새창으로"><img src="/site/main/img/instagram_icon.svg" alt="인스타그램"></a>
+						</div>
+						<a href="https://ent.wsi.ac.kr/page/index.jsp?code=ent0301" target="_blank" title="해당페이지가 새창으로 열립니다" class="popupBanner">
+							<h5>2027학년도 <span>정시모집 안내</span></h5>
+							<p class="bannerText em">원서접수 : 2027. 1. 4(월) ~ 1. 20(수)</p>
+							<p class="more">자세히보기 <i class="fa-regular fa-arrow-up-right"></i></p>
+							<img src="/site/main/img/mainVisualStu_2.png" alt="">
+							<span>입학</span>
+						</a>
+					</div>
+				</div>
+				<div class="inner inner2" style="visibility:hidden">
+					<ul class="popupSlider">
+						<li>
+							<div>
+								<a href="https://youtu.be/R8_tWESu1Fg?si=q6GPMAxxn2xS27lW" target="_blank"><img src="/site/main/popup/popup260807.jpg" alt="제과제빵학부 기업연계(성심당)전공 신설" class="width100"></a>
+							</div>
+						</li>
+						<li>
+							<div>
+								<a href="/board/read.jsp?id=225223&code=square0101" target="_self" title="해당페이지로 이동합니다"><img src="/site/main/popup/popup261124.jpg?ver1" alt="[2026학년도 계절학기(겨울) 기숙사 신청 일자 안내] 입사 신청 기간: 2026.12.01(화) 10:00 ~ 12.07(월) 17:00 선발자 발표: 2026.12.09 (화) 고지서 출력 및 기숙사비 납부: 2026.12.14 (월)10:00 ~ 12.16 (수) 16:00 / 자세히보기"></a>
+							</div>
+						</li>	
+						<li>
+							<div>
+								<a href="/board/read.jsp?id=224192&code=square0101" target="_self" title="해당페이지로 이동합니다"><img src="/site/main/popup/popup260310.jpg" alt="2026학년도 재학생 온라인 폭력 예방교육 / 실시 기간 : 2026.03.09.(월) ~ 2026.11.27.(금) / 실시 대상 : 우송정보대학 재학생 전원 필수 / 실시 방법 : LMS에 탑재 된 온라인으로 진행 / 자세히보기"></a>
+							</div>
+						</li>	
+						<li>
+							<div>
+								<img src="/site/main/popup/popup250522.jpg" alt="우송정보대학 대전광역시 RISE 지역혁신중심 대학지원체계 사업선정 5년간 총 사업비 168억">
+							</div>	
+						</li>
+						<li>
+							<div>
+								<img src="/site/main/popup/popup260929.jpg" alt="교육부 한국연구재단 AID">
+							</div>	
+						</li>
+						<li>
+							<div>
+								<a href="/board/read.jsp?id=222930&code=square0101" target="_self" title="해당페이지로 이동합니다"><img src="/site/main/popup/popup250519.jpg" alt="우송정보대학·대전동부경찰서 보이스피싱 주의 안내 . 최근 대학생을 상대로 『검사 사칭』 피싱 범죄가 급증하고 있습니다. 해당 수법은 “중고 거래사기나 계좌계설에 명의가 도용되었다”며 피해자 확인 명목으로 계좌이체나 소액결제를 유도해 금전을 편취하는 방식입니다. 계좌이체, 소액결제를 유도할 경우 100% 보이스피싱임으로 전화를 바로 끊고, 피해 발생시 ☏112로 신고 바랍니다. / 자세히보기"></a>
+							</div>
+						</li>	
+						<li>						
+							<div>
+								<a href="https://cec.wsi.ac.kr/page/index.jsp?code=cec0401" target="_blank" title="건설기계 VR 교육센터 수강신청 페이지가 새창으로 열립니다"><img src="/site/main/popup/popup20240503_wsi_n.jpg" alt="건설기계VR교육센터 'VR 장비 성능개선
+								굴착기·지게차 운전기능사 자격취득과정 수강생 모집 / *모집일정 : 2025년3월10일~ (월~금/09~18시) *교육시간 : 이론과정 10시간 / VR실습 10~12시간 *교육장소 : 테크노디자인센터(E1) 9층 *문의처 : 042-629-6400/ 수강 신청하기"></a>
+							</div>
+						</li>	
+						<li>
+							<div>
+								<a href="https://ent.wsi.ac.kr/site/ent/vr/" target="_blank" title="우송정보대학 실습실 VR 보기 페이지가 새창으로 열립니다"><img src="/site/main/popup/popup220608_n.jpg" alt="우송정보대학 실습실 VR 보기"></a>
+							</div>	
+						</li>
+						<li>
+							<div>
+								<a href="/board/read.jsp?id=223843&code=square0101" target="_self" title="해당페이지로 이동합니다"><img src="/site/main/popup/popup251202.jpg" alt="학내 유사종교 포교활동으로 인한 피해예방 안내 / 심리검사와 설문조사는 대학 및 단과대학/학과를 통해 이뤄집니다 심리검사와 설문조사에서는 개인정보를 요구하지 않으며, 추가적인 만남 등을 요구하지 않습니다 유사종교 포교활동으로 의심되는 상황 적발시 본교 학생복지처 (042-629-6212)로 즉시 전화 요망 / 자세히보기"></a>
+							</div>	
+						</li>
+					</ul>
+					
+				</div>
+				<div class="popCloseWrap"><a href="javascript:void(0)" class="popClose popupClose2" title="팝업 닫기"><i class="fa-light fa-xmark"></i></a></div>
+			</div>
+		</div>
+	</div>
+	<!-- //popupZone -->
+	<!-- popupZone -->
+	<script>
+		$(document).ready(function(){
+			var isDesktop = window.matchMedia('(min-width:1025px)').matches;
+			var $slider = $('.popupSlider');
+			var popupSlider;
+			
+			// pc
+			if (isDesktop) {
+				var $firstLi = $slider.find('li').not('.bx-clone').first();
+				$firstLi.addClass('popupFixedItem');
+				$slider.before($firstLi);
+
+				popupSlider = $slider.bxSlider({
+					captions: false,
+					auto: true,
+					autoControls: false,
+					controls: true,
+					autoHover: true,
+					pager: false,
+					pause: 4000,
+					touchEnabled: (navigator.maxTouchPoints > 0),
+					slideWidth: 290,
+					minSlides: 1,
+					maxSlides: 3,
+					moveSlides: 1,
+					slideMargin: 37,
+					onSliderLoad: function(currentIndex){
+						$slider.find('a').attr('tabindex', -1);
+						$slider.find('li').not('.bx-clone').eq(currentIndex).find('a').attr('tabindex', 0);
+						$('#popupZone .inner').css('visibility', 'visible').animate({opacity:1});
+					},
+					onSlideBefore: function($slideElement, oldIndex, newIndex){
+						$slider.find('a').attr('tabindex', -1);
+						$slider.find('li').not('.bx-clone').eq(newIndex).find('a').attr('tabindex', 0);
+					}
+				});
+
+			} else {
+				// mobile
+				popupSlider = $slider.bxSlider({
+					captions: false,
+					auto: true,
+					autoControls: false,
+					controls: true,
+					autoHover: true,
+					pager: false,
+					pause: 4000,
+					touchEnabled: (navigator.maxTouchPoints > 0),
+					slideWidth: 290,
+					minSlides: 1,
+					maxSlides: 4,
+					moveSlides: 1,
+					slideMargin: 37,
+					onSliderLoad: function(currentIndex){
+						$slider.find('a').attr('tabindex', -1);
+						$slider.find('li').not('.bx-clone').eq(currentIndex).find('a').attr('tabindex', 0);
+						$('#popupZone .inner').css('visibility', 'visible').animate({opacity:1});
+					},
+					onSlideBefore: function($slideElement, oldIndex, newIndex){
+						$slider.find('a').attr('tabindex', -1);
+						$slider.find('li').not('.bx-clone').eq(newIndex).find('a').attr('tabindex', 0);
+					}
+				});
+			}
+
+			$slider.find('a').focusin(function () {
+				popupSlider.stopAuto();
+			});
+		});
+	</script>
+	<!-- //popupZone -->
+
+
+		<div id="bodyConWrap">
+			<article id="mainWrap">
+				 <div class="mainVisualwarp" aria-roledescription="carousel" aria-label="메인 비주얼">
+					<div class="mvTrack">
+
+						<!-- 슬라이드 1 -->
+						<div class="mvSlide mvSlide1 mvSlideVideo" role="group" aria-roledescription="slide" aria-label="1 / 3">
+							<div class="mainTextWrap">
+								<div class="WOOSONGWrap">
+									<span class="mainText_WOO">WOO</span><span class="mainText_SONG">SONG</span>
+								</div>
+								<div class="mainText">
+									<p>특성화 <span>72</span><strong>년</strong>, 글로벌 <span>100</span><strong>년</strong></p>
+									<p class="subText"><span>세계</span>를 <span>품은 나</span>, <span>세계</span>를 향한 <span>꿈</span></p>
+								</div>
+								<div class="mainBtnWrap">
+									<a href="https://www.youtube.com/playlist?list=PLQDQfTt_79JGLT_icfNaLLn0XbjVMSMxM" target="_blank">릴레이 인터뷰 <i class="fa-regular fa-arrow-up-right-from-square"></i></a>
+									<a href="https://www.youtube.com/watch?v=atUmSCz26wQ" target="_blank">플레시몹 영상 <i class="fa-regular fa-arrow-up-right-from-square"></i></a>
+								</div>
+							</div>
+							<video class="mian_Video web_Video" autoplay muted loop playsinline preload="auto">
+								<source src="/site/main/img/video/wsi_video01.mp4?ver4" type="video/mp4">
+							</video>
+							<video class="mian_Video mobile_Video" autoplay muted loop playsinline preload="auto">
+								<source src="/site/main/img/video/wsi_video01_1.mp4?ver2" type="video/mp4">
+							</video>
+							
+						</div>
+
+						<!-- 슬라이드 2 -->
+						<div class="mvSlide mvSlide2 mvSlideVideo" role="group" aria-roledescription="slide" aria-label="2 / 3">
+							<div class="mainTextWrap">
+								<div class="WOOSONGWrap">
+									<span class="mainText_WOO">WOO</span><span class="mainText_SONG">SONG</span>
+								</div>
+								<div class="mainText">
+									<p>특성화 <span>72</span><strong>년</strong>, 글로벌 <span>100</span><strong>년</strong></p>
+									<p class="subText"><span>세계</span>를 <span>품은 나</span>, <span>세계</span>를 향한 <span>꿈</span></p>
+								</div>
+								<div class="mainBtnWrap">
+									<a href="https://www.youtube.com/playlist?list=PLQDQfTt_79JGLT_icfNaLLn0XbjVMSMxM" target="_blank">릴레이 인터뷰 <i class="fa-regular fa-arrow-up-right-from-square"></i></a>
+									<a href="https://www.youtube.com/watch?v=atUmSCz26wQ" target="_blank">플레시몹 영상 <i class="fa-regular fa-arrow-up-right-from-square"></i></a>
+								</div>
+							</div>
+							<video class="mian_Video web_Video" autoplay muted loop playsinline preload="auto">
+								<source src="/site/main/img/video/wsi_video02.mp4?ver4" type="video/mp4">
+							</video>
+							<video class="mian_Video mobile_Video" autoplay muted loop playsinline preload="auto">
+								<source src="/site/main/img/video/wsi_video02_1.mp4?ver3" type="video/mp4">
+							</video>
+							
+						</div>
+
+						<!-- 슬라이드 3 -->
+						<div class="mvSlide mvSlide3" role="group" aria-roledescription="slide" aria-label="3 / 3">
+							<div class="mainTextWrap_1">
+								<div class="mainText_1">
+									<p class="mainT01">대한민국 실용교육의 중심,</p>
+									<p class="mainT02"><span>한국대표명장</span>을 키우는 <span><br class="show-1250">명품대학</span></p>
+								</div>
+								<div class="subText_1">
+									<p>바른 인성과 자기 주도적 리더십을 갖추고 <br class="show-500">실무능력을 겸비한 글로벌 인재 양성</p>
+								</div>
+								<div class="textBox">
+									<p>미래직업 가치의 변화</p>
+									<span>·</span>
+									<p>Life-Time Management</p>
+									<span>·</span>
+									<p>입학자원 다양화</p>
+									<span>·</span>
+									<p>단기집중 교육</p>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="mvControl">
+						<div class="mvSegments" role="group" aria-label="슬라이드 선택"></div>
+						<button type="button" class="mvPrev" aria-label="이전 슬라이드"><i class="fa-solid fa-chevron-left"></i></button>
+						<button type="button" class="mvNext" aria-label="다음 슬라이드"><i class="fa-solid fa-chevron-right"></i></button>
+						<button type="button" class="mvPause" aria-label="자동 롤링 정지"><i class="fa-solid fa-pause"></i></button>
+					</div>
+				</div>
+				
+				<script>
+				(function () {
+					const root = document.querySelector('.mainVisualwarp');
+					if (!root) return;
+
+					const slides = Array.from(root.querySelectorAll('.mvSlide'));
+					const segWrap = root.querySelector('.mvSegments');
+					const prevBtn = root.querySelector('.mvPrev');
+					const nextBtn = root.querySelector('.mvNext');
+					const pauseBtn = root.querySelector('.mvPause');
+					const DELAY = 6000; // 영상 없는 슬라이드 시간(ms)
+					const POPUP_SELECTOR = '#popupZone'; // 레이어 팝업 선택자 (다르면 수정)
+
+					let current = 0;
+					let elapsed = 0;
+					let lastTime = null;
+					let paused = false;
+					let activeVideo = null;
+					const segs = [];
+
+					// 팝업이 화면에 떠 있는지 확인
+					function isPopupOpen() {
+						const pop = document.querySelector(POPUP_SELECTOR);
+						if (!pop || !document.body.contains(pop)) return false;
+						if (pop.getClientRects().length === 0) return false; // display:none (부모 포함)
+						return getComputedStyle(pop).visibility !== 'hidden';
+					}
+
+					let held = isPopupOpen(); // 팝업이 열려 있으면 대기 상태로 시작
+
+					// 세그먼트 생성
+					slides.forEach(function (_, i) {
+						const seg = document.createElement('button');
+						seg.type = 'button';
+						seg.className = 'mvSeg';
+						seg.setAttribute('aria-label', (i + 1) + '번 슬라이드 보기');
+						seg.innerHTML = '<span class="track"><span class="fill"></span></span>';
+						seg.addEventListener('click', function () { goTo(i); });
+						segWrap.appendChild(seg);
+						segs.push(seg);
+					});
+
+					// 모든 영상: 반복 끄고, 끝나면 다음 슬라이드로
+					root.querySelectorAll('video').forEach(function (v) {
+						v.loop = false;
+						v.addEventListener('ended', function () {
+							if (v === activeVideo) goTo(current + 1);
+						});
+					});
+
+					function render(p) {
+						segs.forEach(function (seg, i) {
+							const w = i < current ? 100 : i === current ? p * 100 : 0;
+							seg.querySelector('.fill').style.width = w + '%';
+							if (i === current) seg.setAttribute('aria-current', 'true');
+							else seg.removeAttribute('aria-current');
+						});
+					}
+
+					function visibleVideo(slide) {
+						return Array.from(slide.querySelectorAll('video')).find(function (v) {
+							return getComputedStyle(v).display !== 'none';
+						}) || null;
+					}
+
+					// 영상 재생 (실패 시 DELAY 타이머로 전환)
+					function startVideo(v) {
+						v.play().catch(function () {
+							if (activeVideo === v) {
+								activeVideo = null;
+								elapsed = 0;
+							}
+						});
+					}
+
+					function playVideo() {
+						root.querySelectorAll('video').forEach(function (v) { v.pause(); });
+						activeVideo = null;
+
+						const v = visibleVideo(slides[current]);
+						if (!v) return;
+
+						v.muted = true;
+						v.currentTime = 0;
+						activeVideo = v;
+						if (paused || held) return; // 팝업 대기 중이면 재생하지 않음
+
+						startVideo(v);
+					}
+
+					// 팝업이 닫혔을 때 호출: 대기 해제 후 처음부터 시작
+					function releaseHold() {
+						if (!held) return;
+						held = false;
+						elapsed = 0;
+						lastTime = null;
+						if (activeVideo) {
+							activeVideo.currentTime = 0;
+							if (!paused) startVideo(activeVideo);
+						}
+					}
+
+					function setPauseUI() {
+						const icon = pauseBtn.querySelector('i');
+						icon.className = paused ? 'fa-solid fa-play' : 'fa-solid fa-pause';
+						pauseBtn.setAttribute('aria-label', paused ? '자동 롤링 재생' : '자동 롤링 정지');
+					}
+
+					function updatePauseBtn() {
+						const isVideo = slides[current].classList.contains('mvSlideVideo');
+						pauseBtn.hidden = !isVideo;
+						if (!isVideo && paused) {
+							paused = false;
+							setPauseUI();
+						}
+					}
+
+					function goTo(i) {
+						slides[current].classList.remove('is-active');
+						current = (i + slides.length) % slides.length;
+						slides[current].classList.add('is-active');
+						elapsed = 0;
+						render(0);
+						updatePauseBtn();
+						playVideo();
+					}
+
+					function tick(t) {
+						if (lastTime === null) lastTime = t;
+						const dt = Math.min(t - lastTime, 100);
+						lastTime = t;
+
+						if (activeVideo) {
+							const d = activeVideo.duration;
+							render(d ? activeVideo.currentTime / d : 0);
+						} else {
+							if (!paused && !held) { // 팝업 대기 중엔 타이머 멈춤
+								elapsed += dt;
+								if (elapsed >= DELAY) goTo(current + 1);
+							}
+							render(Math.min(elapsed / DELAY, 1));
+						}
+						requestAnimationFrame(tick);
+					}
+
+					prevBtn.addEventListener('click', function () { goTo(current - 1); });
+					nextBtn.addEventListener('click', function () { goTo(current + 1); });
+
+					pauseBtn.addEventListener('click', function () {
+						paused = !paused;
+						setPauseUI();
+						if (activeVideo && !held) { // ★
+							paused ? activeVideo.pause() : startVideo(activeVideo);
+						}
+					});
+
+					window.matchMedia('(max-width: 768px)').addEventListener('change', playVideo);
+
+					// 모바일 스와이프
+					let touchX = 0, touchY = 0, touching = false;
+
+					root.addEventListener('touchstart', function (e) {
+						if (e.target.closest('button, a')) { touching = false; return; }
+						touching = true;
+						touchX = e.touches[0].clientX;
+						touchY = e.touches[0].clientY;
+					}, { passive: true });
+
+					root.addEventListener('touchend', function (e) {
+						if (!touching) return;
+						touching = false;
+						const dx = e.changedTouches[0].clientX - touchX;
+						const dy = e.changedTouches[0].clientY - touchY;
+						if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+							goTo(dx < 0 ? current + 1 : current - 1);
+						}
+					}, { passive: true });
+
+					// 팝업 닫힘 감지
+					document.addEventListener('popupClosed', releaseHold); // 방법 1: 직접 이벤트
+
+					if (held) { // 방법 2: 팝업이 숨겨지거나 삭제되는 것을 자동 감지
+						const pop = document.querySelector(POPUP_SELECTOR);
+						const mo = new MutationObserver(function () {
+							if (!isPopupOpen()) {
+								mo.disconnect();
+								releaseHold();
+							}
+						});
+						mo.observe(pop, { attributes: true, attributeFilter: ['style', 'class'] });
+						if (pop.parentNode) mo.observe(pop.parentNode, { childList: true });
+					}
+
+					// 시작
+					slides[0].classList.add('is-active');
+					render(0);
+					updatePauseBtn();
+					playVideo();
+					requestAnimationFrame(tick);
+				})();
+				</script>
+			</article>
+		</div>
+		<div class="QuickBtnWrap">
+		  <div class="QuickBtn">
+
+			<button type="button" class="QuickArrow QuickPrev" aria-label="이전 슬라이드">
+			  <i class="fa-regular fa-chevron-left"></i>
+			</button>
+
+			<div class="QuickViewport">
+			  <div class="QuickTrack">
+				  <div class="QuickBtnSlide">
+					<div class="QuickCard">
+						<a href="https://wsinfo.wsi.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>대학정보시스템</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-browser rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://pds.wsi.ac.kr:8444/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>웹관리시스템</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-laptop rightIcon"></i>
+						</a>
+					</div>	
+					
+					<div class="QuickCard">
+						<a href="http://woosongart.wsu.ac.kr/main/index.jsp" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>우송예술회관</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-building rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://www.fsporex.co.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>F스포렉스</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-regular fa-person-swimming rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://cec.wsi.ac.kr/main/index.jsp" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>공용장비지원센터</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-users-gear rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://www.youtube.com/watch?v=sHUV_f9f-7w" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>대학 홍보영상</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-video rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://www.wsi.ac.kr/site/main/interview/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>졸업생 인터뷰</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-microphone-lines rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://vr.wsi.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>사이버 캠퍼스투어</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-sharp fa-light fa-vr-cardboard rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://www.wsi.ac.kr/site/main/promotion/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>학과 홍보영상</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-video rightIcon"></i>
+						</a>
+					</div>	
+					
+					<div class="QuickCard">
+						<a href="https://www.wsi.ac.kr/site/main/wsi_map/campusmap.html" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>캠퍼스 안내</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-map-location-dot rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://blue.wsi.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>평생교육원</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-sharp fa-light fa-seedling rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://wsckli.wsi.ac.kr/main/index.jsp" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>한국어교육센터</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-school rightIcon"></i>
+						</a>
+					</div>	
+				</div>
+				<div class="QuickBtnSlide">
+					<div class="QuickCard">
+						<a href="https://www.wsi.ac.kr/page/online_list.jsp" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>온라인학생상담</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-sharp fa-light fa-comments rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://career.wsi.ac.kr/ target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>취업넷</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-handshake rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="https://library.wsu.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>우송도서관</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-book rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://www.kosaf.go.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>한국장학재단</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-graduation-cap rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="/page/index.jsp?code=intro1101" class="QuickCard" title="해당페이지로 이동합니다">
+							<p>찾아오시는 길</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-location-dot rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="/page/index.jsp?code=intro1001a"class="QuickCard" title="해당페이지로 이동합니다">
+							<p>교내 전화번호</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-sharp fa-light fa-phone rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="/page/index.jsp?code=life0201a" class="QuickCard" title="해당페이지로 이동합니다">
+							<p>증명서 발급</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-print rightIcon"></i>
+						</a>
+					</div>	
+					
+					<div class="QuickCard">
+						<a href="http://sign.wsi.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>전자결재시스템</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-mobile rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://www.koreab2b.com/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>전자구매시스템</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-laptop-mobile rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://mail.wsi.ac.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>웹메일 </p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-paper-plane rightIcon"></i>
+						</a>
+					</div>	
+					<div class="QuickCard">
+						<a href="http://wsi.webminwon.kr/" target="_blank" class="QuickCard" title="해당페이지가 새창으로 열립니다">
+							<p>증명서 원본조회</p>
+							<i class="fa-light fa-arrow-up-right leftIcon"></i>
+							<i class="fa-light fa-folder-magnifying-glass rightIcon"></i>
+						</a>
+					</div>	
+				</div>
+			  </div><!-- //QuickTrack -->
+			</div><!-- //QuickViewport -->
+
+			<button type="button" class="QuickArrow QuickNext" aria-label="다음 슬라이드">
+			  <i class="fa-regular fa-chevron-right"></i>
+			</button>
+			
+			<div class="QuickDots"></div>
+			
+		 </div><!-- //QuickBtn -->
+       </div><!-- //QuickBtnWrap -->
+	   
+		<script>
+		document.querySelectorAll('.QuickBtn').forEach(function (wrap) {
+		  var track  = wrap.querySelector('.QuickTrack');
+		  var prev   = wrap.querySelector('.QuickPrev');
+		  var next   = wrap.querySelector('.QuickNext');
+		  var dotsEl = wrap.querySelector('.QuickDots');
+
+		  var LOOP     = true;   // 마지막 다음에 처음으로
+		  var AUTOPLAY = false;   // 자동 롤링
+		  var DELAY    = 4000;   // 자동 롤링 간격(ms)
+		  var ROWS     = 2;      // 줄 수 (항상 2줄)
+
+		  // 화면 너비별 열 수 (위에서부터 검사, 해당 없으면 6열)
+		  var BREAKPOINTS = [
+			{ max: 360,  cols: 1 },
+			{ max: 720,  cols: 2 },
+			{ max: 960,  cols: 3 },
+			{ max: 1200, cols: 4 },
+			{ max: 1400, cols: 5 }
+		  ];
+
+		  function getCols() {
+			var w = window.innerWidth;
+			for (var i = 0; i < BREAKPOINTS.length; i++) {
+			  if (w <= BREAKPOINTS[i].max) return BREAKPOINTS[i].cols;
+			}
+			return 6;
+		  }
+
+		  // 모든 카드 수집 (안쪽 a에도 QuickCard 클래스가 있어서 > 로 바깥 div만 선택)
+		  var cards = Array.prototype.slice.call(wrap.querySelectorAll('.QuickBtnSlide > .QuickCard'));
+
+		  var slides = [], dots = [];
+		  var total = 0, index = 0, perPage = 0;
+
+		  // 열 수 × 2개씩 카드를 다시 묶어서 슬라이드 생성
+		  function build() {
+			var cols = getCols();
+			wrap.style.setProperty('--cols', cols);      // CSS 열 수도 같은 값으로
+			var newPerPage = cols * ROWS;
+			if (newPerPage === perPage) return;          // 열 수가 그대로면 다시 만들 필요 없음
+
+			var firstCard = index * perPage;             // 보던 카드 위치 유지
+			perPage = newPerPage;
+
+			track.innerHTML = '';
+			slides = [];
+			for (var i = 0; i < cards.length; i += perPage) {
+			  var slide = document.createElement('div');
+			  slide.className = 'QuickBtnSlide';
+			  cards.slice(i, i + perPage).forEach(function (c) { slide.appendChild(c); });
+			  track.appendChild(slide);
+			  slides.push(slide);
+			}
+			total = slides.length;
+			index = Math.min(Math.floor(firstCard / perPage), total - 1);
+
+			// 점 다시 만들기
+			dotsEl.innerHTML = '';
+			dots = slides.map(function (_, n) {
+			  var b = document.createElement('button');
+			  b.type = 'button';
+			  b.setAttribute('aria-label', (n + 1) + '번째 슬라이드');
+			  b.addEventListener('click', function () { go(n); restart(); });
+			  dotsEl.appendChild(b);
+			  return b;
+			});
+
+			var single = total <= 1;
+			prev.style.display = next.style.display = dotsEl.style.display = single ? 'none' : '';
+		  }
+
+		  function go(i) {
+			index = LOOP ? (i + total) % total : Math.max(0, Math.min(i, total - 1));
+			track.style.transform = 'translateX(' + (-slides[index].offsetLeft) + 'px)';
+
+			slides.forEach(function (s, n) {
+			  s.inert = n !== index;                     // 화면 밖 링크로 Tab 이동 방지
+			  s.setAttribute('aria-hidden', n !== index);
+			});
+			dots.forEach(function (d, n) { d.classList.toggle('active', n === index); });
+
+			if (!LOOP) {
+			  prev.disabled = index === 0;
+			  next.disabled = index === total - 1;
+			}
+		  }
+
+		  // 애니메이션 없이 즉시 위치 맞추기
+		  function jump() {
+			track.style.transition = 'none';
+			go(index);
+			track.offsetHeight;                          // 강제 리플로우
+			track.style.transition = '';
+		  }
+
+		  prev.addEventListener('click', function () { go(index - 1); restart(); });
+		  next.addEventListener('click', function () { go(index + 1); restart(); });
+
+		  // 모바일 스와이프
+		  var startX = 0;
+		  track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
+		  track.addEventListener('touchend', function (e) {
+			var diff = e.changedTouches[0].clientX - startX;
+			if (Math.abs(diff) > 50) go(diff < 0 ? index + 1 : index - 1);
+			play();
+		  });
+
+		  // 창 크기 변경 시: 열 수가 바뀌면 다시 묶고, 위치 보정
+		  var resizeTimer;
+		  window.addEventListener('resize', function () {
+			clearTimeout(resizeTimer);
+			resizeTimer = setTimeout(function () {
+			  build();
+			  jump();
+			  restart();
+			}, 150);
+		  });
+
+		  // 자동 롤링 (마우스 올리거나 키보드 포커스 시 정지)
+		  var timer;
+		  function play()    { if (AUTOPLAY && total > 1) { stop(); timer = setInterval(function () { go(index + 1); }, DELAY); } }
+		  function stop()    { clearInterval(timer); }
+		  function restart() { stop(); play(); }
+
+		  wrap.addEventListener('mouseenter', stop);
+		  wrap.addEventListener('mouseleave', play);
+		  wrap.addEventListener('focusin', stop);
+		  wrap.addEventListener('focusout', play);
+
+		  build();
+		  jump();
+		  play();
+		});
+		</script>
+		
+		<div class="noticeWrap">
+			<div class="noticeTitle">
+				<h4>wsi notice</h4>
+				<a href="/board/index.jsp?code=square0101" target="_self" title="공지사항 페이지로 이동합니다"><i class="fa-sharp fa-solid fa-circle-plus"></i></a>
+			</div>
+			<div class="noticeBoxWrap">
+												
+								<a href="../board/read.jsp?id=225233&code=square0101" class="noticeBox" title="2027년 한국장학재단 창업기숙사 입주생 모집 안내 게시글로 이동합니다.">
+									<h6>2027년 한국장학재단 창업기숙사 입주생 모집 안내</h6>
+									<p class="date">2026.11.26</p>
+								</a>
+								
+								<a href="../board/read.jsp?id=225230&code=square0101" class="noticeBox" title="2027년 1학기 농림축산식품부 대학장학금 장학생 선발 안내 게시글로 이동합니다.">
+									<h6>2027년 1학기 농림축산식품부 대학장학금 장학생 선발 안내</h6>
+									<p class="date">2026.11.25</p>
+								</a>
+								
+								<a href="../board/read.jsp?id=225229&code=square0101" class="noticeBox" title="2026학년도 2학기 국가근로장학사업 운영내용 및 자체선발기준 안내 게시글로 이동합니다.">
+									<h6>2026학년도 2학기 국가근로장학사업 운영내용 및 자체선발기준 안내</h6>
+									<p class="date">2026.11.25</p>
+								</a>
+								
+								<a href="../board/read.jsp?id=225223&code=square0101" class="noticeBox" title="2026학년도 계절학기(겨울) 재학생 기숙사 신청 공고 게시글로 이동합니다.">
+									<h6>2026학년도 계절학기(겨울) 재학생 기숙사 신청 공고</h6>
+									<p class="date">2026.11.24</p>
+								</a>
+								
+			</div>
+		</div>
+		<div class="informationWrap">
+			<div class="informationTitle">
+				<h4>information<br class="show-425"> for wsi</h4>
+				<div class="informationBtn">
+					<a href="/page/index.jsp?code=life0102b" title="해당페이지로 이동합니다">장학제도 <i class="fa-sharp-duotone fa-light fa-arrow-right"></i></a>
+					<a href="https://ent.wsi.ac.kr/" title="해당페이지가 새창으로 열립니다" target="_blank">입학홈페이지 <i class="fa-sharp-duotone fa-light fa-arrow-right"></i></a>
+				</div>
+			</div>
+			<div class="informationCon">
+				<div class="informationLeft">
+				  <div class="ImgViewport">
+					<div class="ImgTrack">
+					  <div class="ImgSlideWrap">
+						<a href="https://www.youtube.com/watch?v=dmpuYUTolwE" title="해당페이지가 새창으로 열립니다" target="_blank">
+						  <img src="/site/main/img/information01.png" alt="대전 BIG3 상륙">
+						</a>
+					  </div>
+					</div>
+				  </div>
+
+				  <div class="ImgControl">
+					<div class="ImgDots"></div>					
+				  </div>
+				</div>
+				<script>
+					document.querySelectorAll('.informationLeft').forEach(function (wrap) {
+					  var track  = wrap.querySelector('.ImgTrack');
+					  var slides = wrap.querySelectorAll('.ImgTrack > .ImgSlideWrap');
+					  var dotsEl = wrap.querySelector('.ImgDots');
+					  var total  = slides.length;
+					  var index  = 0;
+					  var DELAY  = 4000;   // 자동 롤링 간격(ms)
+
+					  // 점 생성
+					  var dots = [];
+					  slides.forEach(function (_, i) {
+						var b = document.createElement('button');
+						b.type = 'button';
+						b.setAttribute('aria-label', (i + 1) + '번째 이미지 보기');
+						b.addEventListener('click', function () { go(i); restart(); });
+						dotsEl.appendChild(b);
+						dots.push(b);
+					  });
+
+					  function go(i) {
+						index = (i + total) % total;
+						track.style.transform = 'translateX(' + (-100 * index) + '%)';
+						slides.forEach(function (s, n) {
+						  s.inert = n !== index;
+						  s.setAttribute('aria-hidden', n !== index);
+						});
+						dots.forEach(function (d, n) {
+						  d.classList.toggle('active', n === index);
+						  d.setAttribute('aria-current', n === index ? 'true' : 'false');
+						});
+					  }
+
+					  // 자동 롤링
+					  var timer;
+					  function play()    { stop(); if (total > 1) timer = setInterval(function () { go(index + 1); }, DELAY); }
+					  function stop()    { clearInterval(timer); }
+					  function restart() { stop(); play(); }
+
+					  // 마우스 올리거나 키보드 포커스 시 잠시 멈춤
+					  wrap.addEventListener('mouseenter', stop);
+					  wrap.addEventListener('mouseleave', play);
+					  wrap.addEventListener('focusin', stop);
+					  wrap.addEventListener('focusout', play);
+
+					  // 모바일 스와이프
+					  var startX = 0;
+					  track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
+					  track.addEventListener('touchend', function (e) {
+						var diff = e.changedTouches[0].clientX - startX;
+						if (Math.abs(diff) > 50) go(diff < 0 ? index + 1 : index - 1);
+						play();
+					  });
+
+					  if (total <= 1) wrap.querySelector('.ImgControl').style.display = 'none';
+
+					  go(0);
+					  play();
+					});
+				</script>
+
+				<div class="informationRight">
+					<div class="informationRightTop">
+						<a href="https://ent.wsi.ac.kr/site/ent/image/wsi2027.pdf" title="pdf파일이 새창으로 열립니다" target="_blank">
+							<img src="/site/main/img/information02.png" alt="2027 모집요강">
+						</a>
+					</div>
+					<div class="informationRightBottom">
+						<a href="https://www.youtube.com/watch?v=sHUV_f9f-7w" title="해당페이지가 새창으로 열립니다" target="_blank">
+							<div class="textTitle">
+								<h5>대학 홍보 영상</h5>
+								<i class="fa-solid fa-circle-chevron-right"></i>
+							</div>
+							<p>K-STAGE x K-WAVE<br>BRAND-K를 만드는 대학</p>
+							<img src="/site/main/img/information03.png" alt="대학 홍보 영상">
+						</a>
+						<a href="https://www.wsi.ac.kr/site/main/promotion/" title="해당페이지가 새창으로 열립니다" target="_blank">
+							<div class="textTitle">
+								<h5>학과 홍보 영상</h5>
+								<i class="fa-solid fa-circle-chevron-right"></i>
+							</div>
+							<p>취업으로 가는 모든 길이 꽃길<br>학과 홍보 영상</p>
+							<img src="/site/main/img/information04.png" alt="학과 홍보 영상">
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="hotissueWrap">
+		  <div class="hotissueTitle">
+			<h4><span>wsi</span> hot issue</h4>
+			<a href="/board/index.jsp?code=square0301" target="_self" title="보도자료 페이지로 이동합니다"><i class="fa-sharp fa-solid fa-circle-plus"></i></a>
+		  </div>
+
+		  <div class="hotissueSlider">
+			<button type="button" class="hotissueArrow hotissuePrev" aria-label="이전 소식">
+			  <i class="fa-regular fa-chevron-left"></i>
+			</button>
+
+			<div class="hotissueViewport">
+			  <div class="hotissueBoxWrap">
+					
+	
+	<a href="/board/read.jsp?id=225224&code=square0301" class="hotissueBox" title="해당페이지로 이동합니다">
+		<span>보도자료</span>
+		<div class="hotissueCon">
+			<img src="/data/file/947857a0404419228b68a0a0d4c69a17.jpg" alt="">
+			<div class="textWrap">
+				<h6>우송정보대학, 제17회 총장배 전국태권도대회 성황리 개최... 전...</h6>
+				<p>자세히보기 +</p>
+			</div>
+		</div>
+	</a>
+	
+	<a href="/board/read.jsp?id=225213&code=square0301" class="hotissueBox" title="해당페이지로 이동합니다">
+		<span>보도자료</span>
+		<div class="hotissueCon">
+			<img src="/data/file/75823b87bac0cfb8d445ceb8f23e0db7.jpeg" alt="">
+			<div class="textWrap">
+				<h6>우송정보대학 AID사업단, 지역 전문대 재학생 대상 ‘AI 원데이 ...</h6>
+				<p>자세히보기 +</p>
+			</div>
+		</div>
+	</a>
+	
+	<a href="/board/read.jsp?id=225212&code=square0301" class="hotissueBox" title="해당페이지로 이동합니다">
+		<span>보도자료</span>
+		<div class="hotissueCon">
+			<img src="/data/file/28168ef5fa83e5e063322c2317b953ed.png" alt="">
+			<div class="textWrap">
+				<h6>우송정보대학·대전보건대학교 AID사업단 「생성형 AI 실무역량 ...</h6>
+				<p>자세히보기 +</p>
+			</div>
+		</div>
+	</a>
+	
+	<a href="/board/read.jsp?id=225200&code=square0301" class="hotissueBox" title="해당페이지로 이동합니다">
+		<span>보도자료</span>
+		<div class="hotissueCon">
+			<img src="/data/file/3291c829e2cf05e543aaec0c147ca3a0.jpg" alt="">
+			<div class="textWrap">
+				<h6>우송정보대학 철도차량운전과,  코레일 시흥철도차량정비단 현장...</h6>
+				<p>자세히보기 +</p>
+			</div>
+		</div>
+	</a>
+	
+				</div><!-- //hotissueBoxWrap -->
+			</div><!-- //hotissueViewport -->
+
+			<button type="button" class="hotissueArrow hotissueNext" aria-label="다음 소식">
+			  <i class="fa-regular fa-chevron-right"></i>
+			</button>
+		  </div><!-- //hotissueSlider -->
+
+		</div><!-- //hotissueWrap -->
+		<script>
+			document.querySelectorAll('.hotissueSlider').forEach(function (wrap) {
+			  var view  = wrap.querySelector('.hotissueViewport');
+			  var track = wrap.querySelector('.hotissueBoxWrap');
+			  var boxes = track.querySelectorAll('.hotissueBox');
+			  var prev  = wrap.querySelector('.hotissuePrev');
+			  var next  = wrap.querySelector('.hotissueNext');
+			  var total = boxes.length;
+			  var index = 0, visible = total, maxIndex = 0;
+			  var DELAY = 3500;   // 자동 롤링 간격(ms)
+
+			  // 화면 너비별 보이는 개수 (해당 없으면 전체 표시 = 롤링 안 함)
+			  var BREAKPOINTS = [
+				{ max: 640,  view: 1 },
+				{ max: 1000, view: 2 },
+				{ max: 1300, view: 3 }
+			  ];
+
+			  function getView() {
+				var w = window.innerWidth;
+				for (var i = 0; i < BREAKPOINTS.length; i++) {
+				  if (w <= BREAKPOINTS[i].max) return BREAKPOINTS[i].view;
+				}
+				return total;
+			  }
+
+			  function setup() {
+				visible = Math.min(getView(), total);
+				wrap.classList.toggle('is-slider', visible < total);
+				view.style.setProperty('--view', visible);
+				maxIndex = total - visible;
+				if (index > maxIndex) index = maxIndex;
+			  }
+
+			  function go(i) {
+				if (i > maxIndex) i = 0;
+				if (i < 0) i = maxIndex;
+				index = i;
+
+				var x = maxIndex > 0 ? boxes[index].offsetLeft - boxes[0].offsetLeft : 0;
+				track.style.transform = 'translateX(' + (-x) + 'px)';
+
+				boxes.forEach(function (b, n) {
+				  var hidden = n < index || n >= index + visible;
+				  b.inert = hidden;
+				  b.setAttribute('aria-hidden', hidden);
+				});
+			  }
+
+			  function jump() {
+				track.style.transition = 'none';
+				go(index);
+				track.offsetHeight;
+				track.style.transition = '';
+			  }
+
+			  // 자동 롤링
+			  var timer;
+			  function play()    { stop(); if (maxIndex > 0) timer = setInterval(function () { go(index + 1); }, DELAY); }
+			  function stop()    { clearInterval(timer); }
+			  function restart() { stop(); play(); }
+
+			  prev.addEventListener('click', function () { go(index - 1); restart(); });
+			  next.addEventListener('click', function () { go(index + 1); restart(); });
+
+			  wrap.addEventListener('mouseenter', stop);
+			  wrap.addEventListener('mouseleave', play);
+			  wrap.addEventListener('focusin', stop);
+			  wrap.addEventListener('focusout', play);
+
+			  // 모바일 스와이프
+			  var startX = 0;
+			  track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
+			  track.addEventListener('touchend', function (e) {
+				var diff = e.changedTouches[0].clientX - startX;
+				if (Math.abs(diff) > 50) go(diff < 0 ? index + 1 : index - 1);
+				play();
+			  });
+
+			  // 창 크기 변경
+			  var resizeTimer;
+			  window.addEventListener('resize', function () {
+				clearTimeout(resizeTimer);
+				resizeTimer = setTimeout(function () { setup(); jump(); play(); }, 150);
+			  });
+
+			  setup();
+			  jump();
+			  play();
+			});
+			</script>
+		
+		<div class="shortsWrap">
+			<div class="shortsTitle">
+				<h4><span>wsi</span> shorts</h4>
+				<div class="sns">
+					<a href="https://www.youtube.com/channel/UCCUE06lHzDNazJgnBPxB2BA" title="해당페이지가 새창으로 열립니다" target="_blank"><img src="/site/main/img/youtube_icon.svg" alt="유튜브 아이콘"></a>
+					<a href="https://blog.naver.com/woosong_info" title="해당페이지가 새창으로 열립니다" target="_blank"><img src="/site/main/img/blog_icon.svg" alt="블로그 아이콘"></a>
+					<a href="https://www.instagram.com/woosong_college/" title="해당페이지가 새창으로 열립니다" target="_blank"><img src="/site/main/img/instagram_icon.svg" alt="인스타그램 아이콘"></a>
+				</div>				
+			</div>
+			<div class="shortsSlider">
+			  <button type="button" class="shortsArrow shortsPrev" aria-label="이전 숏츠">
+				<i class="fa-regular fa-chevron-left"></i>
+			  </button>
+				<div class="shortsViewport">
+					<div class="shortsBoxWrap">
+						<a href="https://www.youtube.com/shorts/aQJlVVkEPLY" target="_blank" class="shortsBox" title="해당페이지가 새창으로 열립니다">
+							<img src="/site/main/img/shorts01.png" alt="학과 숏터뷰1">
+						</a>
+						<a href="https://www.youtube.com/shorts/UPXSBH0bi9M" target="_blank" class="shortsBox" title="해당페이지가 새창으로 열립니다">
+							<img src="/site/main/img/shorts02.png" alt="학과 숏터뷰2">
+						</a>
+						<a href="https://www.youtube.com/shorts/V8GLDVvVOTo" target="_blank" class="shortsBox" title="해당페이지가 새창으로 열립니다">
+							<img src="/site/main/img/shorts03.png" alt="학과 숏터뷰3">
+						</a>
+						<a href="https://www.youtube.com/shorts/eF399BPtnGI" target="_blank" class="shortsBox" title="해당페이지가 새창으로 열립니다">
+							<img src="/site/main/img/shorts04.png" alt="학과 숏터뷰4">
+						</a>
+						<a href="https://www.youtube.com/shorts/hCioh_Kw04Q" target="_blank" class="shortsBox" title="해당페이지가 새창으로 열립니다">
+							<img src="/site/main/img/shorts05.png" alt="학과 숏터뷰5">
+						</a>
+					</div>
+				</div>
+				<button type="button" class="shortsArrow shortsNext" aria-label="다음 숏츠">
+				<i class="fa-regular fa-chevron-right"></i>
+			  </button>
+			</div>
+			<script>
+			document.querySelectorAll('.shortsSlider').forEach(function (wrap) {
+			  var view  = wrap.querySelector('.shortsViewport');
+			  var track = wrap.querySelector('.shortsBoxWrap');
+			  var boxes = track.querySelectorAll('.shortsBox');
+			  var prev  = wrap.querySelector('.shortsPrev');
+			  var next  = wrap.querySelector('.shortsNext');
+			  var total = boxes.length;
+			  var index = 0, visible = total, maxIndex = 0;
+			  var DELAY = 3000;   // 자동 롤링 간격(ms)
+
+			  // 화면 너비별 보이는 개수 (해당 없으면 전체 표시 = 롤링 안 함)
+			  var BREAKPOINTS = [
+				{ max: 560,  view: 1 },
+				{ max: 800,  view: 2 },
+				{ max: 1100, view: 3 },
+				{ max: 1400, view: 4 }
+			  ];
+
+			  function getView() {
+				var w = window.innerWidth;
+				for (var i = 0; i < BREAKPOINTS.length; i++) {
+				  if (w <= BREAKPOINTS[i].max) return BREAKPOINTS[i].view;
+				}
+				return total;
+			  }
+
+			  function setup() {
+				visible = Math.min(getView(), total);
+				wrap.classList.toggle('is-slider', visible < total);
+				view.style.setProperty('--view', visible);
+				maxIndex = total - visible;
+				if (index > maxIndex) index = maxIndex;
+			  }
+
+			  function go(i) {
+				if (i > maxIndex) i = 0;          // 끝 다음은 처음으로
+				if (i < 0) i = maxIndex;          // 처음 이전은 끝으로
+				index = i;
+
+				var x = maxIndex > 0 ? boxes[index].offsetLeft - boxes[0].offsetLeft : 0;
+				track.style.transform = 'translateX(' + (-x) + 'px)';
+
+				boxes.forEach(function (b, n) {
+				  var hidden = n < index || n >= index + visible;
+				  b.inert = hidden;
+				  b.setAttribute('aria-hidden', hidden);
+				});
+			  }
+
+			  function jump() {
+				track.style.transition = 'none';
+				go(index);
+				track.offsetHeight;
+				track.style.transition = '';
+			  }
+
+			  // 자동 롤링
+			  var timer;
+			  function play()    { stop(); if (maxIndex > 0) timer = setInterval(function () { go(index + 1); }, DELAY); }
+			  function stop()    { clearInterval(timer); }
+			  function restart() { stop(); play(); }
+
+			  // 화살표
+			  prev.addEventListener('click', function () { go(index - 1); restart(); });
+			  next.addEventListener('click', function () { go(index + 1); restart(); });
+
+			  // 마우스 올리거나 키보드 포커스 시 잠시 멈춤
+			  wrap.addEventListener('mouseenter', stop);
+			  wrap.addEventListener('mouseleave', play);
+			  wrap.addEventListener('focusin', stop);
+			  wrap.addEventListener('focusout', play);
+
+			  // 모바일 스와이프
+			  var startX = 0;
+			  track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
+			  track.addEventListener('touchend', function (e) {
+				var diff = e.changedTouches[0].clientX - startX;
+				if (Math.abs(diff) > 50) go(diff < 0 ? index + 1 : index - 1);
+				play();
+			  });
+
+			  // 창 크기 변경
+			  var resizeTimer;
+			  window.addEventListener('resize', function () {
+				clearTimeout(resizeTimer);
+				resizeTimer = setTimeout(function () { setup(); jump(); play(); }, 150);
+			  });
+
+			  setup();
+			  jump();
+			  play();
+			});
+			</script>			
+
+			<div class="marquee">
+			  <div class="marqueeTrack">
+				<span>Woosong College</span>
+				<span aria-hidden="true">Woosong College</span>
+			  </div>
+			</div>
+		</div>
+		
+		<div class="prideWrap">
+			<div class="prideCon">
+				<div class="pride">
+					<img src="/site/main/img/pride01.png" alt="전문대학 혁신지원사업 3주기 선정">
+					<p>전문대학 혁신지원사업<br>3주기 선정</p>
+				</div>
+				<div class="pride">
+					<img src="/site/main/img/pride02.png" alt="대전광역시 지역혁신중심 대학지원체계(RISE) 사업 선정">
+					<p>대전광역시 지역혁신중심<br>대학지원체계(RISE) 사업 선정</p>
+				</div>
+				<div class="pride">
+					<img src="/site/main/img/pride03.png" alt="창업교육 혁신 선도대학(SCOUT) 사업 선정">
+					<p>창업교육 혁신<br>선도대학(SCOUT) 사업 선정</p>
+				</div>
+				<div class="pride">
+					<img src="/site/main/img/pride04.png" alt="전문대학 기관평가인증 획득">
+					<p>전문대학<br>기관평가인증 획득</p>
+				</div>
+				<div class="pride">
+					<img src="/site/main/img/pride05.png" alt="한국간호교육평가원 간호인증평가 선정">
+					<p>한국간호교육평가원<br>간호인증평가 선정</p>
+				</div>
+				<div class="pride">
+					<img src="/site/main/img/pride01.png" alt="동물보건사 양성기관 인증평가 획득">
+					<p>동물보건사 양성기관<br>인증평가 획득</p>
+				</div>
+			</div>
+		</div>
+
+
+		<!-- footer -->
+		<footer id="footer">
+			<section>
+				<div class="footerTop">
+					<div class="gositeWrap">
+						<div class="go_site2">
+							<h3><a href="javascript:void(0)" title="학과홈페이지 메뉴의 하위메뉴가 축소됨">학과 홈페이지 바로가기 &nbsp;&nbsp;<i class="fa-regular fa-angle-up"></i></a></h3>
+							<ul class="go_site2_view goSite">
+								
+<style>
+	.page_bar {height:auto !important}
+	#pagingWrap {width:100%; color:#000; font-style:normal; margin:30px 0 10px 0; font-weight:bold; text-align:center}
+	#pagingWrap img {vertical-align:middle}
+	#pagingWrap a {display:inline-block; width:31px; height:31px; line-height:31px; vertical-align:middle; border:none; margin:0 3px 0 2px; font-size:14px; color:#000; border-radius:1px; border-color:#fff; text-decoration:none}
+	#pagingWrap a:hover,#pagingWrap a:focus {background-color:#fafafa; color:#000; text-decoration:none}
+	#pagingWrap a span {position:absolute; z-index:-1; visibility:hidden}
+	#pagingWrap .first {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_first.svg") center no-repeat; border-color:#dee2e6}
+	#pagingWrap .prev {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_prev.svg") center no-repeat; border-color:#dee2e6; margin-right:30px}
+	#pagingWrap .next {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_next.svg") center no-repeat; border-color:#dee2e6; margin-left:30px}
+	#pagingWrap .last {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_last.svg") center no-repeat; border-color:#dee2e6}
+	#pagingWrap .current {display:inline-block; background:#343a40; border:none; color:#fff; width:31px; height:31px; line-height:31px; vertical-align:middle; border-radius:1px; border-radius:2px}
+</style>
+	
+	<li><a href="http://beca.wsi.ac.kr" target="_blank" title="K-베이커리학부 페이지가 새창으로 열립니다">K-베이커리학부</a></li>
+	
+	<li><a href="http://kbeauty.wsi.ac.kr" target="_blank" title="K-뷰티학부 페이지가 새창으로 열립니다">K-뷰티학부</a></li>
+	
+	<li><a href="http://kfood.wsi.ac.kr" target="_blank" title="K-푸드조리과 페이지가 새창으로 열립니다">K-푸드조리과</a></li>
+	
+	<li><a href="http://cosme.wsi.ac.kr" target="_blank" title="뷰티디자인학부 페이지가 새창으로 열립니다">뷰티디자인학부</a></li>
+	
+	<li><a href="http://animal.wsi.ac.kr" target="_blank" title="반려동물학부 페이지가 새창으로 열립니다">반려동물학부</a></li>
+	
+	<li><a href="http://vetnurse.wsi.ac.kr" target="_blank" title="동물보건과 페이지가 새창으로 열립니다">동물보건과</a></li>
+	
+	<li><a href="http://culinary.wsi.ac.kr" target="_blank" title="외식조리전공 페이지가 새창으로 열립니다">외식조리전공</a></li>
+	
+	<li><a href="http://newkfood.wsi.ac.kr" target="_blank" title="K-푸드(한식)전공 페이지가 새창으로 열립니다">K-푸드(한식)전공</a></li>
+	
+	<li><a href="http://bread.wsi.ac.kr" target="_blank" title="제과제빵전공 페이지가 새창으로 열립니다">제과제빵전공</a></li>
+	
+	<li><a href="http://major-sungsim.wsi.ac.kr" target="_blank" title="기업연계(성심당)전공 페이지가 새창으로 열립니다">기업연계(성심당)전공</a></li>
+	
+	<li><a href="http://venturebake.wsi.ac.kr" target="_blank" title="조리·제과제빵과 페이지가 새창으로 열립니다">조리·제과제빵과</a></li>
+	
+	<li><a href="http://music.wsi.ac.kr" target="_blank" title="글로벌실용예술학부 페이지가 새창으로 열립니다">글로벌실용예술학부</a></li>
+	
+	<li><a href="http://japanfood.wsi.ac.kr" target="_blank" title="일본외식조리학부 페이지가 새창으로 열립니다">일본외식조리학부</a></li>
+	
+	<li><a href="http://e-sports.wsi.ac.kr" target="_blank" title="e-스포츠과 페이지가 새창으로 열립니다">e-스포츠과</a></li>
+	
+	<li><a href="http://cwt.wsi.ac.kr" target="_blank" title="만화웹툰과 페이지가 새창으로 열립니다">만화웹툰과</a></li>
+	
+	<li><a href="http://green.wsi.ac.kr/main/index.jsp" target="_blank" title="관광(크리에이터)과 페이지가 새창으로 열립니다">관광(크리에이터)과</a></li>
+	
+	<li><a href="http://car.wsi.ac.kr" target="_blank" title="스마트자동차기계학부 페이지가 새창으로 열립니다">스마트자동차기계학부</a></li>
+	
+	<li><a href="http://archi.wsi.ac.kr" target="_blank" title="리모델링건축과 페이지가 새창으로 열립니다">리모델링건축과</a></li>
+	
+	<li><a href="http://fire.wsi.ac.kr" target="_blank" title="재난소방안전관리과 페이지가 새창으로 열립니다">재난소방안전관리과</a></li>
+	
+	<li><a href="http://digital.wsi.ac.kr/" target="_blank" title="철도전기과 페이지가 새창으로 열립니다">철도전기과</a></li>
+	
+	<li><a href="http://railway.wsi.ac.kr" target="_blank" title="철도차량운전과 페이지가 새창으로 열립니다">철도차량운전과</a></li>
+	
+	<li><a href="http://civil.wsi.ac.kr" target="_blank" title="철도토목안전과 페이지가 새창으로 열립니다">철도토목안전과</a></li>
+	
+	<li><a href="http://nursing.wsi.ac.kr" target="_blank" title="간호학과 페이지가 새창으로 열립니다">간호학과</a></li>
+	
+	<li><a href="http://medical.wsi.ac.kr" target="_blank" title="보건의료행정과 페이지가 새창으로 열립니다">보건의료행정과</a></li>
+	
+	<li><a href="http://social.wsi.ac.kr" target="_blank" title="사회복지과 페이지가 새창으로 열립니다">사회복지과</a></li>
+	
+	<li><a href="http://childhood.wsi.ac.kr" target="_blank" title="유아교육과 페이지가 새창으로 열립니다">유아교육과</a></li>
+	
+	<li><a href="http://smd.wsi.ac.kr" target="_blank" title="자율전공학부(스포츠운동재활과) 페이지가 새창으로 열립니다">자율전공학부(스포츠운동재활과)</a></li>
+	
+	<li><a href="https://parkgolf.wsi.ac.kr/main/index.jsp" target="_blank" title="자율전공학부(파크골프산업과) 페이지가 새창으로 열립니다">자율전공학부(파크골프산업과)</a></li>
+	
+	<li><a href="http://sft.wsi.ac.kr" target="_blank" title="스마트팩토리과 페이지가 새창으로 열립니다">스마트팩토리과</a></li>
+	
+	<li><a href="http://safety.wsi.ac.kr" target="_blank" title="산업안전과 페이지가 새창으로 열립니다">산업안전과</a></li>
+	
+	<li><a href="#" target="_blank" title="================== 페이지가 새창으로 열립니다">==================</a></li>
+	
+	<li><a href="#" target="_blank" title="2025년도 기준 학과 페이지가 새창으로 열립니다">2025년도 기준 학과</a></li>
+	
+	<li><a href="http://pet.wsi.ac.kr" target="_blank" title="펫케어전공 페이지가 새창으로 열립니다">펫케어전공</a></li>
+	
+	<li><a href="http://sihot.wsi.ac.kr" target="_blank" title="호텔관광과 페이지가 새창으로 열립니다">호텔관광과</a></li>
+	
+	<li><a href="http://cit.wsi.ac.kr" target="_blank" title="컴퓨터소프트웨어과 페이지가 새창으로 열립니다">컴퓨터소프트웨어과</a></li>
+	
+	<li><a href="http://broadcasting.wsi.ac.kr" target="_blank" title="방송영상제작전공 페이지가 새창으로 열립니다">방송영상제작전공</a></li>
+	
+	<li><a href="http://media.wsi.ac.kr" target="_blank" title="시각·멀티미디어전공 페이지가 새창으로 열립니다">시각·멀티미디어전공</a></li>
+	
+	<li><a href="http://patissier.wsi.ac.kr" target="_blank" title="파티시에과 페이지가 새창으로 열립니다">파티시에과</a></li>
+	
+	<li><a href="http://chef.wsi.ac.kr" target="_blank" title="마스터셰프과 페이지가 새창으로 열립니다">마스터셰프과</a></li>
+	
+							</ul>
+						</div>
+						<div class="go_site1">
+							<h3><a href="javascript:void(0)" title="우송학원관련사이트 메뉴의 하위메뉴가 축소됨">우송학원 관련사이트 바로가기 &nbsp;&nbsp;<i class="fa-regular fa-angle-up"></i></a></h3>
+							<ul class="go_site1_view goSite">
+								
+<style>
+	.page_bar {height:auto !important}
+	#pagingWrap {width:100%; color:#000; font-style:normal; margin:30px 0 10px 0; font-weight:bold; text-align:center}
+	#pagingWrap img {vertical-align:middle}
+	#pagingWrap a {display:inline-block; width:31px; height:31px; line-height:31px; vertical-align:middle; border:none; margin:0 3px 0 2px; font-size:14px; color:#000; border-radius:1px; border-color:#fff; text-decoration:none}
+	#pagingWrap a:hover,#pagingWrap a:focus {background-color:#fafafa; color:#000; text-decoration:none}
+	#pagingWrap a span {position:absolute; z-index:-1; visibility:hidden}
+	#pagingWrap .first {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_first.svg") center no-repeat; border-color:#dee2e6}
+	#pagingWrap .prev {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_prev.svg") center no-repeat; border-color:#dee2e6; margin-right:30px}
+	#pagingWrap .next {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_next.svg") center no-repeat; border-color:#dee2e6; margin-left:30px}
+	#pagingWrap .last {position:relative; background:url("https://www.wsi.ac.kr/site/common/image/btn_last.svg") center no-repeat; border-color:#dee2e6}
+	#pagingWrap .current {display:inline-block; background:#343a40; border:none; color:#fff; width:31px; height:31px; line-height:31px; vertical-align:middle; border-radius:1px; border-radius:2px}
+</style>
+	
+	<li><a href="http://www.wsu.ac.kr" target="_blank" title="우송대학교 페이지가 새창으로 열립니다">우송대학교</a></li>
+	
+	<li><a href="http://www.solbridge.ac.kr" target="_blank" title="솔브릿지국제경영대학 페이지가 새창으로 열립니다">솔브릿지국제경영대학</a></li>
+	
+	<li><a href="http://history.wsu.ac.kr" target="_blank" title="우송학원 60주년 역사관 페이지가 새창으로 열립니다">우송학원 60주년 역사관</a></li>
+	
+	<li><a href="http://ctl.wsi.ac.kr" target="_blank" title="교수학습지원센터 페이지가 새창으로 열립니다">교수학습지원센터</a></li>
+	
+	<li><a href="http://wsjanghak.wsu.ac.kr" target="_blank" title="우송장학회 페이지가 새창으로 열립니다">우송장학회</a></li>
+	
+	<li><a href="http://inbp.wsi.ac.kr" target="_blank" title="Master Class INBP 페이지가 새창으로 열립니다">Master Class INBP</a></li>
+	
+	<li><a href="http://library.wsu.ac.kr" target="_blank" title="우송도서관 페이지가 새창으로 열립니다">우송도서관</a></li>
+	
+	<li><a href="http://whc.wsi.ac.kr" target="_blank" title="인권센터 페이지가 새창으로 열립니다">인권센터</a></li>
+	
+	<li><a href="https://career.wsi.ac.kr" target="_blank" title="취업넷 페이지가 새창으로 열립니다">취업넷</a></li>
+	
+	<li><a href="http://cec.wsi.ac.kr/main/index.jsp" target="_blank" title="공용장비지원센터 페이지가 새창으로 열립니다">공용장비지원센터</a></li>
+	
+	<li><a href="http://itedu.wsu.ac.kr/" target="_blank" title="우송IT교육센터 페이지가 새창으로 열립니다">우송IT교육센터</a></li>
+	
+	<li><a href="http://blue.wsi.ac.kr" target="_blank" title="평생교육원 페이지가 새창으로 열립니다">평생교육원</a></li>
+	
+	<li><a href="https://woosongart.wsu.ac.kr/main/index.jsp" target="_blank" title="우송예술회관 페이지가 새창으로 열립니다">우송예술회관</a></li>
+	
+	<li><a href="https://wscamp.wsu.ac.kr/" target="_blank" title="우송수련원 페이지가 새창으로 열립니다">우송수련원</a></li>
+	
+	<li><a href="http://wsckli.wsi.ac.kr/main/index.jsp" target="_blank" title="한국어교육센터 페이지가 새창으로 열립니다">한국어교육센터</a></li>
+	
+	<li><a href="http://www.fsporex.co.kr/" target="_blank" title="F스포렉스 페이지가 새창으로 열립니다">F스포렉스</a></li>
+	
+	<li><a href="http://solpine.wsu.ac.kr" target="_blank" title="솔파인 레스토랑 페이지가 새창으로 열립니다">솔파인 레스토랑</a></li>
+	
+	<li><a href="http://www.mma.go.kr" target="_blank" title="병무청 페이지가 새창으로 열립니다">병무청</a></li>
+	
+	<li><a href="http://dual.wsi.ac.kr" target="_blank" title="일학습병행 공동훈련센터 페이지가 새창으로 열립니다">일학습병행 공동훈련센터</a></li>
+	
+	<li><a href="http://gongja.wsu.ac.kr" target="_blank" title="공자아카데미 페이지가 새창으로 열립니다">공자아카데미</a></li>
+	
+							</ul>
+						</div>
+					</div>	
+					
+					<script>
+					(function () {
+					  var items = document.querySelectorAll('.gositeWrap .go_site1, .gositeWrap .go_site2');
+
+					  function close(item) {
+						var btn = item.querySelector('h3 a');
+						var icon = btn.querySelector('i');
+						item.classList.remove('on');
+						icon.classList.add('fa-angle-up');
+						icon.classList.remove('fa-angle-down');
+						btn.title = btn.title.replace('확장됨', '축소됨');
+						btn.setAttribute('aria-expanded', 'false');
+					  }
+
+					  function open(item) {
+						var btn = item.querySelector('h3 a');
+						var icon = btn.querySelector('i');
+						item.classList.add('on');
+						icon.classList.remove('fa-angle-up');
+						icon.classList.add('fa-angle-down');
+						btn.title = btn.title.replace('축소됨', '확장됨');
+						btn.setAttribute('aria-expanded', 'true');
+					  }
+
+					  items.forEach(function (item) {
+						item.querySelector('h3 a').addEventListener('click', function (e) {
+						  e.preventDefault();
+						  var isOpen = item.classList.contains('on');
+						  items.forEach(close);          // 다른 쪽은 닫기
+						  if (!isOpen) open(item);
+						});
+					  });
+
+					  // 바깥 클릭 / ESC로 닫기
+					  document.addEventListener('click', function (e) {
+						if (!e.target.closest('.gositeWrap')) items.forEach(close);
+					  });
+					  document.addEventListener('keydown', function (e) {
+						if (e.key === 'Escape') items.forEach(close);
+					  });
+					})();
+					</script>
+				</div>
+				<div class="footerBottom">
+					<div class="footerLeftWrap">
+						<img src="/site/main/img/WhiteLogo.png" alt="logo">
+						<address>(34518) 대전광역시 동구 백룡로 59 우송정보대학<br>대표번호 : 042)629-6114 <span>/</span> 입학안내 : 042)629-6486, 6487 <span>/</span> 장학금안내 : 042)629-6213</address>
+						<div class="footerBtn">
+							<div class="footerBtnTop">
+								<a href="/page/index.jsp?code=life0102b" title="해당페이지로 이동합니다">장학제도 안내</a><span class="bar"></span>
+								<a href="/page/index.jsp?code=intro0901a" title="해당페이지로 이동합니다">캠퍼스맵</a><span class="bar"></span>
+								<a href="https://career.wsi.ac.kr/" target="_blank" title="해당페이지가 새창으로 열립니다">취업넷 <i class="fa-sharp fa-light fa-arrow-up-right"></i></a><span class="bar"></span>
+								<a href="/page/index.jsp?code=life0201a" title="해당페이지로 이동합니다">증명서 발급 및 기재사항 정정</a><span class="bar"></span>
+								<a href="http://wsi.webminwon.kr/" target="_blank" title="해당페이지가 새창으로 열립니다">증명서 진위여부 확인 <i class="fa-sharp fa-light fa-arrow-up-right"></i></a>
+							</div>
+							<div class="footerBtnBottom">
+								<a href="/page/index.jsp?code=etc0101" title="해당페이지로 이동합니다">게시판이용안내</a><span class="bar"></span>
+								<a href="/board/index.jsp?code=intro0502b" title="해당페이지로 이동합니다">예·결산현황</a><span class="bar"></span>
+								<a href="/board/index.jsp?code=intro0502e" title="해당페이지로 이동합니다">대학자체평가결과보고서</a><span class="bar"></span>
+								<a href="http://www.academyinfo.go.kr/pubinfo/pubinfo0020/list.do?schlId=0000452" target="_blank" title="해당페이지가 새창으로 열립니다">대학정보공시 <i class="fa-sharp fa-light fa-arrow-up-right"></i></a><span class="bar"></span>
+								<a href="https://www.wsi.ac.kr/page/index.jsp?code=etc0201" target="_blank" title="해당페이지가 새창으로 열립니다" class="pointColor">개인정보처리방침 <i class="fa-sharp fa-light fa-arrow-up-right"></i></a>
+							</div>
+						</div>
+						<p class="copyright">Copyright 2026 Woosong College. All rights reserved.</p>					
+					</div>
+					<div class="footerRightWrap">
+						 <h5><span>NO.1</span><br>PROFESSIONAL<br>COLLEGE</h5>
+						 <div class="sns">
+							<a href="https://www.youtube.com/channel/UCCUE06lHzDNazJgnBPxB2BA" title="해당페이지가 새창으로 열립니다" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+							<a href="https://blog.naver.com/woosong_info" title="해당페이지가 새창으로 열립니다" target="_blank"><strong>b</strong></a>
+							<a href="https://www.instagram.com/woosong_college/" title="해당페이지가 새창으로 열립니다" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+						 </div>
+					</div>
+				</div>
+			</section>
+		</footer>
+		<!-- //footer -->
+
+	</div>
+	<!-- //wrap -->
+	<!--<script src="/site/common/jquery-3.6.0.min.js"></script>-->
+	<script src="/site/common/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	<script src="/site/common/jquery-3.7.1.min.js"></script>
+	<script src="/site/common/jquery-migrate-3.5.0.min.js"></script>
+	<script src="/site/common/bxslider/4.2.12/jquery.bxslider.min.js"></script>	
+	<script src="/site/main/js/common2024_v1.js"></script>
+	<script src="/site/common/jquery.rwdImageMaps.min.js"></script>
+	<script>
+		$(document).ready(function() {
+			$('img[usemap]').rwdImageMaps();
+		});
+	</script>
+</body>
+</html> 
+
+
+<script>
+
+<script>
+$(function () {
+  var $items = $('li.more');
+  var code = new URLSearchParams(location.search).get('code');
+
+  // 1) 현재 URL의 code와 일치하는 2뎁스에만 on2 부여
+  //    (HTML에 하드코딩된 on2 / aria-selected는 무시하고 다시 계산)
+  $items.find('.depth2_list li').removeClass('on2')
+        .children('a').attr('aria-selected', 'false');
+
+  $items.find('.depth2_list a').each(function () {
+    var href = $(this).attr('href') || '';
+    var m = href.match(/code=([^&]+)/);
+    if (m && m[1] === code) {
+      $(this).attr('aria-selected', 'true').parent().addClass('on2');
+      return false; // 첫 번째 일치 항목만
+    }
+  });
+
+  // 2) 처음 로드: 현재 페이지가 속한 메뉴만 열어두기
+  $items.each(function () {
+    var $li = $(this);
+    var hasCurrent = $li.find('.on2').length > 0;
+    $li.toggleClass('open', hasCurrent)
+       .children('.depth2').toggle(hasCurrent);
+    $li.children('a').attr('aria-expanded', hasCurrent);
+  });
+
+  // 3) 1뎁스 클릭: 2뎁스 첫 번째 메뉴 페이지로 이동
+  $items.children('a').on('click', function (e) {
+    e.preventDefault();
+    var $li = $(this).parent();
+    var $first = $li.find('.depth2_list li:first-child > a');
+
+    // 이미 열려 있는 현재 메뉴를 다시 누르면 접기/펴기만
+    if ($li.find('.on2').length) {
+      var isOpen = $li.hasClass('open');
+      $li.toggleClass('open', !isOpen)
+         .children('.depth2').stop()[isOpen ? 'slideUp' : 'slideDown'](300);
+      $(this).attr('aria-expanded', !isOpen);
+      return;
+    }
+
+    // 다른 스쿨을 누르면 첫 번째 학과로 이동
+    if ($first.length) {
+      location.href = $first.attr('href');
+    }
+  });
+});
+</script>
+
+
+</script>
